@@ -1,0 +1,65 @@
+{
+  "counts": {
+    "media_versions": 12696,
+    "bgm_tracks": 163,
+    "media_sources": 13712,
+    "banks": 4105,
+    "event_mapping": 10297
+  },
+  "reimport_seconds": 1.015,
+  "window_create_show_seconds": 1.913,
+  "search_ms": 25.42,
+  "working_set_mb": 231.6,
+  "conflicts": [
+    {
+      "media_id": "710477505",
+      "versions": 2
+    },
+    {
+      "media_id": "610905270",
+      "versions": 2
+    },
+    {
+      "media_id": "477501109",
+      "versions": 2
+    },
+    {
+      "media_id": "754102849",
+      "versions": 2
+    },
+    {
+      "media_id": "947023988",
+      "versions": 2
+    },
+    {
+      "media_id": "408544466",
+      "versions": 2
+    }
+  ],
+  "manual_overrides": [
+    {
+      "display_name": "剧情 ___ 逃跑刃的追逐",
+      "user_override": "逃跑刃的追逐"
+    }
+  ],
+  "playback_position_ms": 1621,
+  "playback_error": "",
+  "waveform_buckets": 1800,
+  "stats": {
+    "项目": 2,
+    "PCK": 15,
+    "BNK": 4105,
+    "媒体版本": 12696,
+    "BGM": 163,
+    "已匹配内部状态": 162,
+    "未确认": 1,
+    "WAV 字节": 9180218002,
+    "最近导入 UTC": "2026-12-03T02:05:40.653404+00:00",
+    "最近播放": [
+      "菜单 ___ 编队·默认",
+      "菜单 ___ 编队·默认",
+      "菜单 ___ 编队·默认",
+      "菜单 ___ 编队·默认"
+    ]
+  }
+}

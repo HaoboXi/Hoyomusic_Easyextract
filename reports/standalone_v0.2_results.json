@@ -1,0 +1,100 @@
+{
+  "binary": "E:\\HOYOmusic_extractor\\dist\\v0.2.0\\run.dist\\HoyoAudioStudio.exe",
+  "distribution_bytes": 156267083,
+  "checks": {
+    "first_start": {
+      "exit_code": 0,
+      "schema_version": 2,
+      "empty_audio_count": 0,
+      "elapsed_seconds": 3.523
+    },
+    "actual_business": {
+      "exit_code": 0,
+      "version": "0.2.0",
+      "started_at": 1796269962.880121,
+      "status": "completed",
+      "quick_integrity_summary": {
+        "尚未完整校验": 205
+      },
+      "naming_counts": {
+        "完整匹配": 156,
+        "部分匹配": 6,
+        "未匹配": 1
+      },
+      "verified_configs": 7,
+      "stats": {
+        "项目": 2,
+        "PCK": 15,
+        "BNK": 4105,
+        "媒体版本": 12696,
+        "BGM": 163,
+        "已匹配内部状态": 162,
+        "未确认": 1,
+        "WAV 字节": 9180218002,
+        "最近导入 UTC": "2026-12-03T03:52:44.553922+00:00",
+        "最近播放": [
+          "菜单 ___ 编队·默认",
+          "菜单 ___ 编队·默认",
+          "菜单 ___ 编队·默认",
+          "菜单 ___ 编队·默认"
+        ]
+      },
+      "schema_version": 2,
+      "migration_backups": [
+        "C:\\Users\\ESHEEP~1\\AppData\\Local\\Temp\\hoyo-v02-standalone-n43rxsht\\migrated\\library.sqlite3.v1-20261203-115241-82932f.bak"
+      ],
+      "imports": [
+        {
+          "kind": "full",
+          "root": "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract_v2"
+        },
+        {
+          "kind": "bgm",
+          "root": "E:\\NexusAnima_AnimeStudio_Debug\\bgm_scene_named"
+        }
+      ],
+      "playback_track": "菜单 ___ 编队·默认",
+      "playback_position_ms": 2048,
+      "playback_error": "",
+      "waveform_ready": true,
+      "elapsed_seconds": 16.111
+    },
+    "database_integrity": "ok",
+    "manual_names": [
+      [
+        "剧情 ___ 逃跑刃的追逐",
+        1
+      ]
+    ],
+    "conflict_ids": [
+      [
+        "710477505",
+        2
+      ],
+      [
+        "610905270",
+        2
+      ],
+      [
+        "477501109",
+        2
+      ],
+      [
+        "754102849",
+        2
+      ],
+      [
+        "947023988",
+        2
+      ],
+      [
+        "408544466",
+        2
+      ]
+    ]
+  },
+  "clean_windows_vm": false,
+  "python_removed_from_path": true,
+  "isolated_working_directory": true,
+  "v01_binary_unchanged": true
+}

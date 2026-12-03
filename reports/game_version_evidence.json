@@ -1,0 +1,27 @@
+{
+  "game_version": "0.75.0",
+  "resource_version": "未知",
+  "build_version": "3189147",
+  "manifest_hashes": {
+    "E:\\Program Files\\Nexus Anima\\games\\NexusAnima Game\\pkg_version": "825861db198f54f9b2f6e4b5f465b2efda2ad0001475d5f39a28b5f84bd749e5",
+    "E:\\Program Files\\Nexus Anima\\games\\NexusAnima Game\\sdk_pkg_version": "0c479b2731f5fd4aa9eb4bab8a41d6334a3a5cbc561f723a422e5c8862adce7d",
+    "E:\\Program Files\\Nexus Anima\\games\\NexusAnima Game\\NexusAnima_Data\\StreamingAssets\\Bin\\ConfigDownloadManifest.bin": "d90883884a920f51dca23bc6d52360dcc032a1da694e3ac0bcace9aba9562349",
+    "E:\\Program Files\\Nexus Anima\\games\\NexusAnima Game\\NexusAnima_Data\\StreamingAssets\\Bin\\ConfigLoadManifest.bin": "845f6b350314e251b6ba7635e420b3364896e193bd81258c340b1204726df51d",
+    "E:\\Program Files\\Nexus Anima\\games\\NexusAnima Game\\NexusAnima_Data\\PersistentAssets\\Audio\\DownloadMeta\\AudioDownloadManifest.bin": "b46b87272e02b287e76940f1fb5cffdbbde09ef93d4c4ca3009384022f16c63a",
+    "E:\\Program Files\\Nexus Anima\\games\\NexusAnima Game\\NexusAnima_Data\\PersistentAssets\\Bin\\3189147\\ConfigDownloadManifest.bin": "59f851c07c6c1a5ae0d342728ef4414ca30e749a526316a9a67aaa6acabb1b99",
+    "E:\\Program Files\\Nexus Anima\\games\\NexusAnima Game\\NexusAnima_Data\\PersistentAssets\\Bin\\3189147\\ConfigLoadManifest.bin": "a8f468e42022b7c2512b841c920b43875acbb597e2d0411a944f350db0ba6ac4",
+    "E:\\Program Files\\Nexus Anima\\games\\NexusAnima Game\\NexusAnima_Data\\PersistentAssets\\Video\\DownloadMeta\\VideoDownloadManifest.bin": "20eafeca95e1ccad4e73a6132763ee23d6aeb572aa782f616d86ea5b1f8abf1c"
+  },
+  "sources": [
+    {
+      "path": "E:\\Program Files\\Nexus Anima\\games\\NexusAnima Game\\config.ini",
+      "field": "General.game_version",
+      "meaning": "安装基底版本"
+    },
+    {
+      "path": "E:\\Program Files\\Nexus Anima\\games\\NexusAnima Game\\NexusAnima_Data\\PersistentAssets\\Bin",
+      "field": "numeric build directories",
+      "meaning": "本地存在的资源构建目录；多目录不推断当前激活版本"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "version": "0.2.0",
+  "started_at": 1796268087.1146321,
+  "status": "completed",
+  "quick_integrity_summary": {
+    "尚未完整校验": 205
+  },
+  "naming_counts": {
+    "完整匹配": 156,
+    "部分匹配": 6,
+    "未匹配": 1
+  },
+  "verified_configs": 7,
+  "stats": {
+    "项目": 2,
+    "PCK": 15,
+    "BNK": 4105,
+    "媒体版本": 12696,
+    "BGM": 163,
+    "已匹配内部状态": 162,
+    "未确认": 1,
+    "WAV 字节": 9180218002,
+    "最近导入 UTC": "2026-12-03T03:21:28.854249+00:00",
+    "最近播放": [
+      "菜单 ___ 编队·默认",
+      "菜单 ___ 编队·默认",
+      "菜单 ___ 编队·默认",
+      "菜单 ___ 编队·默认"
+    ]
+  },
+  "schema_version": 2,
+  "migration_backups": [
+    "E:\\HOYOmusic_extractor\\artifacts\\ui-v02-final\\library.sqlite3.v1-20261203-112125-3eaca6.bak"
+  ],
+  "imports": [
+    {
+      "kind": "full",
+      "root": "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract_v2"
+    },
+    {
+      "kind": "bgm",
+      "root": "E:\\NexusAnima_AnimeStudio_Debug\\bgm_scene_named"
+    }
+  ],
+  "playback_track": "菜单 ___ 编队·默认",
+  "playback_position_ms": 2048,
+  "playback_error": "",
+  "waveform_ready": true,
+  "elapsed_seconds": 16.211
+}

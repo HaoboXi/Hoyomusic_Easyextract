@@ -1,0 +1,26 @@
+{
+  "before": {
+    "bgm_tracks": 163,
+    "media_versions": 12696,
+    "media_sources": 13712,
+    "banks": 4105,
+    "favorites": 0,
+    "playback_history": 4
+  },
+  "after": {
+    "bgm_tracks": 163,
+    "media_versions": 12696,
+    "media_sources": 13712,
+    "banks": 4105,
+    "favorites": 0,
+    "playback_history": 4
+  },
+  "schema_version": 2,
+  "backup_files": [
+    "artifacts\\v02-regression.sqlite3.v1-20261203-111500-569bea.bak",
+    "artifacts\\v02-regression.sqlite3.v1-20261203-113213-c61979.bak"
+  ],
+  "migration_seconds": 0.2504016999155283,
+  "preserved": true,
+  "failure_rollback": "covered by test_migration_failure_rolls_back"
+}

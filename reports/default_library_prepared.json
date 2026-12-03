@@ -1,0 +1,26 @@
+{
+  "database": "C:\\Users\\esheep_coder\\AppData\\Local\\HoyoAudioStudio\\library.sqlite3",
+  "integrity_check": "ok",
+  "names_unchanged": true,
+  "preview_session": 1,
+  "candidate_bytes": 1067083,
+  "verified_configs": 7,
+  "auto_applied": false,
+  "stats": {
+    "项目": 2,
+    "PCK": 15,
+    "BNK": 4105,
+    "媒体版本": 12696,
+    "BGM": 163,
+    "已匹配内部状态": 162,
+    "未确认": 1,
+    "WAV 字节": 9180218002,
+    "最近导入 UTC": "2026-12-03T03:46:53.663699+00:00",
+    "最近播放": [
+      "菜单 ___ 编队·默认",
+      "菜单 ___ 编队·默认",
+      "菜单 ___ 编队·默认",
+      "菜单 ___ 编队·默认"
+    ]
+  }
+}

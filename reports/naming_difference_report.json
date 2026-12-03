@@ -1,0 +1,21 @@
+{
+  "baseline_matches": 162,
+  "recomputed": {
+    "完整匹配": 156,
+    "部分匹配": 6,
+    "未匹配": 1
+  },
+  "unknown_weather_conditions": 6,
+  "differences": [],
+  "scan_seconds": 5.989,
+  "discovered_configs": 42,
+  "verified_configs": 7,
+  "apply_result": {
+    "applied": 161,
+    "protected_or_untrusted": 2
+  },
+  "undo_restored_all_names": true,
+  "manual_name_preserved": true,
+  "idempotent_preview": true,
+  "data_source": "actual installed configuration files, not a fabricated update"
+}

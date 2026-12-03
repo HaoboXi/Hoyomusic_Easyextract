@@ -1,0 +1,56 @@
+{
+  "metrics": {
+    "full_first_import_seconds": {
+      "v01": 2.322,
+      "v02": 1.308,
+      "change_percent": -43.65,
+      "over_25_percent": false
+    },
+    "bgm_first_import_seconds": {
+      "v01": 0.5,
+      "v02": 0.377,
+      "change_percent": -24.56,
+      "over_25_percent": false
+    },
+    "reimport_seconds": {
+      "v01": 1.015,
+      "v02": 1.22,
+      "change_percent": 20.19,
+      "over_25_percent": false
+    },
+    "search_ms": {
+      "v01": 25.42,
+      "v02": 23.971,
+      "change_percent": -5.7,
+      "over_25_percent": false
+    },
+    "window_create_show_seconds": {
+      "v01": 1.913,
+      "v02": 1.759,
+      "change_percent": -8.05,
+      "over_25_percent": false
+    },
+    "working_set_mb": {
+      "v01": 231.6,
+      "v02": 244.914,
+      "change_percent": 5.75,
+      "over_25_percent": false
+    }
+  },
+  "samples": {
+    "reimport_seconds": [
+      1.2059689997695386,
+      1.2199694002047181,
+      1.379412299953401
+    ],
+    "search_ms": [
+      23.37840013206005,
+      23.02310010418296,
+      24.04349995777011,
+      24.288299959152937,
+      23.97079998627305
+    ]
+  },
+  "investigation": "V0.2 imports now build composite-identity resource snapshots in the same transaction. Snapshot source rows are prefetched in one query and unchanged snapshots skip item insertion. Extra bookkeeping remains visible in repeated-import time; do not claim equal import cost. GUI work remains metadata-only; configuration scans and full integrity checks run in background tasks.",
+  "measurement_limits": "Same desktop and dataset, medians for repeat/search; first import metrics require a fresh artifacts/performance-v02 database. No cross-device or physical-DPI guarantee."
+}

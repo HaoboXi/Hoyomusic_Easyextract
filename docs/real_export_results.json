@@ -1,0 +1,16 @@
+{
+  "platform": "Windows-11-10.0.26100-SP0",
+  "seconds": 0.196,
+  "files": [
+    {
+      "source": "E:\\NexusAnima_AnimeStudio_Debug\\bgm_scene_named\\玩法 ___ 通用·结束.wav",
+      "exported": "E:\\HOYOmusic_extractor\\artifacts\\verified-exports\\玩法\\玩法 ___ 通用·结束.wav",
+      "sha256": "3056bbe35325df033e345e4b4c7ad54879c28d20cab4e119a12c67bfeb76438e"
+    },
+    {
+      "source": "E:\\NexusAnima_AnimeStudio_Debug\\bgm_scene_named\\剧情 ___ 冲浪前奏.wav",
+      "exported": "E:\\HOYOmusic_extractor\\artifacts\\verified-exports\\剧情\\剧情 ___ 冲浪前奏.wav",
+      "sha256": "cecf7744b74bad864c6a068b7ec4c399673c7f593b3f577f372b4274ec0af7ef"
+    }
+  ]
+}

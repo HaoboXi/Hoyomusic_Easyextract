@@ -1,0 +1,23 @@
+{
+  "reimport_seconds": 1.66,
+  "naming_scan_match_seconds": 5.989,
+  "integrity_total_seconds": 48.805,
+  "regression_database": "artifacts\\v02-regression.sqlite3",
+  "stats": {
+    "项目": 2,
+    "PCK": 15,
+    "BNK": 4105,
+    "媒体版本": 12696,
+    "BGM": 163,
+    "已匹配内部状态": 162,
+    "未确认": 1,
+    "WAV 字节": 9180218002,
+    "最近导入 UTC": "2026-12-03T03:32:22.630504+00:00",
+    "最近播放": [
+      "菜单 ___ 编队·默认",
+      "菜单 ___ 编队·默认",
+      "菜单 ___ 编队·默认",
+      "菜单 ___ 编队·默认"
+    ]
+  }
+}

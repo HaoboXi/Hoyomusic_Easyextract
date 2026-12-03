@@ -1,0 +1,21 @@
+..............Input #0, wav, from 'C:/Users/esheep_coder/AppData/Local/Temp/pytest-of-esheep_coder/pytest-42/test_real_eof_list_repeat_rand0/one.wav':
+  Duration: 00:00:00.20, bitrate: 129 kb/s
+  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 8000 Hz, 1 channels, s16, 128 kb/s
+[av1_mf @ 000002325658AA00] could not find any MFT for the given media type
+[av1_mf @ 000002325658AA00] could not create MFT
+[h264_mf @ 000002325658BC80] MFT name: 'H264 Encoder MFT'
+[hevc_mf @ 00000232565888C0] MFT name: 'HEVCVideoExtensionEncoder'
+Input #0, wav, from 'C:/Users/esheep_coder/AppData/Local/Temp/pytest-of-esheep_coder/pytest-42/test_real_eof_list_repeat_rand0/two.wav':
+  Duration: 00:00:00.20, bitrate: 129 kb/s
+  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 8000 Hz, 1 channels, s16, 128 kb/s
+Input #0, wav, from 'C:/Users/esheep_coder/AppData/Local/Temp/pytest-of-esheep_coder/pytest-42/test_real_eof_list_repeat_rand0/one.wav':
+  Duration: 00:00:00.20, bitrate: 129 kb/s
+  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 8000 Hz, 1 channels, s16, 128 kb/s
+Input #0, wav, from 'C:/Users/esheep_coder/AppData/Local/Temp/pytest-of-esheep_coder/pytest-42/test_real_eof_list_repeat_rand0/two.wav':
+  Duration: 00:00:00.20, bitrate: 129 kb/s
+  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 8000 Hz, 1 channels, s16, 128 kb/s
+Input #0, wav, from 'C:/Users/esheep_coder/AppData/Local/Temp/pytest-of-esheep_coder/pytest-42/test_real_eof_list_repeat_rand0/one.wav':
+  Duration: 00:00:00.20, bitrate: 129 kb/s
+  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 8000 Hz, 1 channels, s16, 128 kb/s
+............                                               [100%]
+26 passed in 5.19s

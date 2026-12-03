@@ -1,0 +1,29 @@
+{
+  "platform": "offscreen automated tests, not physical display acceptance",
+  "results": [
+    {
+      "scale": "1",
+      "exit_code": 0,
+      "output": ".......                                                                  [100%]\n7 passed in 3.14s\n",
+      "stderr": ""
+    },
+    {
+      "scale": "1.25",
+      "exit_code": 0,
+      "output": ".......                                                                  [100%]\n7 passed in 3.20s\n",
+      "stderr": ""
+    },
+    {
+      "scale": "1.5",
+      "exit_code": 0,
+      "output": ".......                                                                  [100%]\n7 passed in 3.19s\n",
+      "stderr": ""
+    },
+    {
+      "scale": "2",
+      "exit_code": 0,
+      "output": ".......                                                                  [100%]\n7 passed in 3.14s\n",
+      "stderr": ""
+    }
+  ]
+}

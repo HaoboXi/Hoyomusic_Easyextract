@@ -1,0 +1,10 @@
+{
+  "executable": "E:\\HOYOmusic_extractor\\dist\\run.dist\\HoyoAudioStudio.exe",
+  "exit_code": 0,
+  "elapsed_seconds": 3.437,
+  "isolated_working_directory": true,
+  "python_removed_from_path": true,
+  "database_created": true,
+  "distribution_bytes": 155181131,
+  "stderr": ""
+}

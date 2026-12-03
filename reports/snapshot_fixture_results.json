@@ -1,0 +1,158 @@
+{
+  "source": "synthetic test fixture, not an observed game update",
+  "before": [
+    {
+      "identity": "old-media",
+      "kind": "media",
+      "media_id": "42",
+      "sha256": "fixture-old"
+    },
+    {
+      "identity": "scene-a",
+      "kind": "bgm",
+      "event_ids": "100",
+      "conditions": [
+        [
+          "10",
+          "20"
+        ]
+      ],
+      "sha256": "same-audio",
+      "name": "Old name"
+    }
+  ],
+  "after": [
+    {
+      "identity": "new-media",
+      "kind": "media",
+      "media_id": "42",
+      "sha256": "fixture-new"
+    },
+    {
+      "identity": "scene-a",
+      "kind": "bgm",
+      "event_ids": "100",
+      "conditions": [
+        [
+          "10",
+          "20"
+        ]
+      ],
+      "sha256": "same-audio",
+      "name": "New name"
+    },
+    {
+      "identity": "scene-b",
+      "kind": "bgm",
+      "event_ids": "100",
+      "conditions": [
+        [
+          "10",
+          "30"
+        ]
+      ],
+      "sha256": "same-audio",
+      "name": "Another playback state"
+    }
+  ],
+  "difference": {
+    "新增音频": [
+      {
+        "identity": "new-media",
+        "kind": "media",
+        "media_id": "42",
+        "sha256": "fixture-new"
+      },
+      {
+        "identity": "scene-b",
+        "kind": "bgm",
+        "event_ids": "100",
+        "conditions": [
+          [
+            "10",
+            "30"
+          ]
+        ],
+        "sha256": "same-audio",
+        "name": "Another playback state"
+      }
+    ],
+    "当前快照未出现": [
+      {
+        "identity": "old-media",
+        "kind": "media",
+        "media_id": "42",
+        "sha256": "fixture-old"
+      }
+    ],
+    "名称变化": [
+      {
+        "before": {
+          "identity": "scene-a",
+          "kind": "bgm",
+          "event_ids": "100",
+          "conditions": [
+            [
+              "10",
+              "20"
+            ]
+          ],
+          "sha256": "same-audio",
+          "name": "Old name"
+        },
+        "after": {
+          "identity": "scene-a",
+          "kind": "bgm",
+          "event_ids": "100",
+          "conditions": [
+            [
+              "10",
+              "20"
+            ]
+          ],
+          "sha256": "same-audio",
+          "name": "New name"
+        }
+      }
+    ],
+    "新的音乐状态": [
+      {
+        "identity": "scene-b",
+        "kind": "bgm",
+        "event_ids": "100",
+        "conditions": [
+          [
+            "10",
+            "30"
+          ]
+        ],
+        "sha256": "same-audio",
+        "name": "Another playback state"
+      }
+    ],
+    "Media ID 内容版本变化": [
+      {
+        "media_id": "42",
+        "before": [
+          "fixture-old"
+        ],
+        "after": [
+          "fixture-new"
+        ]
+      }
+    ],
+    "内容变化": [
+      {
+        "media_id": "42",
+        "before": [
+          "fixture-old"
+        ],
+        "after": [
+          "fixture-new"
+        ],
+        "kind": "media"
+      }
+    ],
+    "说明": "未出现只表示本次快照未收录，不证明游戏删除资源；比较依据包含游戏、状态条件和内容哈希。"
+  }
+}
