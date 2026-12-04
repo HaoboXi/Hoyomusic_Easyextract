@@ -28,9 +28,6 @@ class NexusAnimaAdapter:
         candidates = [root / "reports/scene_naming", root.parent / "wwise_extract_v2/reports/scene_naming"]
         return next((p for p in candidates if p.is_dir()), candidates[0])
 
-    def extraction_command(self, root):
-        raise NotImplementedError("资源提取计划在 V0.3 开放；V0.2 不执行提取。")
-
     def detect_game(self,game_root):
         from hoyo_audio_studio.application.naming_service import data_root
         from ..contracts import GameIdentity
@@ -45,8 +42,8 @@ class NexusAnimaAdapter:
         return [PackageReference(path,path.stat().st_size,sub) for sub in ['StreamingAssets/Audio/Pck','PersistentAssets/Audio/Pck'] for path in sorted((root/sub).rglob('*.pck')) if path.is_file()]
 
     def scan_manifest(self,game_root):
-        from hoyo_audio_studio.application.version_service import VersionService
-        return VersionService(None).detect(game_root)
+        from .scanner import NexusScanner
+        return NexusScanner().scan(game_root)
 
     def create_extraction_plan(self,options):
         from ..contracts import ExtractionPlan
@@ -56,8 +53,16 @@ class NexusAnimaAdapter:
             raise ValueError('提取输出必须与原始游戏数据目录隔离')
         return ExtractionPlan(game,options,tuple(self.discover_packages(options.game_root)))
 
-    def extract_audio(self,plan):
-        raise NotImplementedError('V0.2 仅提供提取计划契约；audscan/wwiser/vgmstream 管线将在 V0.3 接入')
+    def extract_audio(self,plan,engine=None,confirmed=False,emit=lambda e:None,cancel=None):
+        """Delegate to the same engine used by the workbench, after explicit review."""
+        if engine is None:raise ValueError('请提供绑定数据库和工具配置的 ExtractionEngine')
+        if not confirmed:raise PermissionError('请先通过 ExtractionEngine 扫描并审阅完整计划')
+        # A typed discovery plan is only an inventory; it is never executable.
+        if not isinstance(plan,dict):raise ValueError('需要包含工具和检查点参数的已审阅执行计划')
+        job_id=engine.register(plan,confirmed=True)
+        result=engine.execute(job_id,emit,cancel)
+        from ..contracts import ExtractionResult
+        return ExtractionResult(self.game_id,Path(result['output_root']),result['status'] in ('已完成','部分完成'))
 
     def analyze_events(self,result):
         if result.game_id!=self.game_id or not result.verified:

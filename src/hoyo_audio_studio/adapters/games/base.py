@@ -9,6 +9,3 @@ class GameAdapter(Protocol):
         """Return import kind for an existing extracted project."""
         ...
 
-    def extraction_command(self, root: Path) -> list[str]:
-        """Future pipeline boundary; V0.1 does not execute extraction."""
-        ...

@@ -18,13 +18,14 @@ from hoyo_audio_studio.ui.pages.naming import NamingPage
 from hoyo_audio_studio.ui.pages.playlists import PlaylistsPage
 from hoyo_audio_studio.ui.pages.resource_manager import ResourceManagerPage
 from hoyo_audio_studio.ui.pages.workbench_helpers import ask_text,safe_call
+from hoyo_audio_studio.ui.pages.extraction_page import ExtractionPage
 
 
 class MainWindow(FluentWindow):
     def __init__(self, database, paths):
         super().__init__()
         self.db, self.paths = database, paths
-        self.setWindowTitle('Hoyo Audio Studio · Hoyo 音乐专属提取器 V0.2.0')
+        self.setWindowTitle('Hoyo Audio Studio · Hoyo 音乐专属提取器 V0.3.0')
         self.setMicaEffectEnabled(False)
         self.resize(1440, 940)
         self.setMinimumSize(1080, 740)
@@ -70,7 +71,8 @@ class MainWindow(FluentWindow):
         self.naming=NamingPage(database,self.library,runner,self.refresh,self.notify)
         self.playlists=PlaylistsPage(database,self.library,self.playback,self.choose_export)
         self.resources=ResourceManagerPage(database,self.library,runner,self.refresh)
-        for page, icon, label in [(self.dashboard, FIF.HOME, '首页'), (self.game_manager, FIF.GAME, '游戏管理'), (self.placeholder('extraction', '资源提取', '计划在 V0.3 开放。当前版本支持导入现有提取结果。'), FIF.DOWNLOAD, '资源提取'), (self.audio, FIF.MUSIC, '完整音频库'), (self.bgm, FIF.ALBUM, 'BGM 音乐库'), (self.naming,FIF.EDIT,'智能命名'),(self.playlists,FIF.ALBUM,'我的歌单'),(self.resources,FIF.FOLDER,'资源管理'), (self.placeholder('events', 'Wwise 事件分析', '计划在 V0.5 完善。现有事件映射已作为原始证据导入。'), FIF.SEARCH, '事件分析'), (self.reports, FIF.DOCUMENT, '报告')]:
+        self.extraction=ExtractionPage(database,runner,self.refresh)
+        for page, icon, label in [(self.dashboard, FIF.HOME, '首页'), (self.game_manager, FIF.GAME, '游戏管理'), (self.extraction, FIF.DOWNLOAD, '资源提取'), (self.audio, FIF.MUSIC, '完整音频库'), (self.bgm, FIF.ALBUM, 'BGM 音乐库'), (self.naming,FIF.EDIT,'智能命名'),(self.playlists,FIF.ALBUM,'我的歌单'),(self.resources,FIF.FOLDER,'资源管理'), (self.placeholder('events', 'Wwise 事件分析', '计划在 V0.5 完善。现有事件映射已作为原始证据导入。'), FIF.SEARCH, '事件分析'), (self.reports, FIF.DOCUMENT, '报告')]:
             self.pages[page.objectName()] = page
             self.addSubInterface(page, icon, label)
         self.pages['settings'] = self.settings
@@ -109,7 +111,7 @@ class MainWindow(FluentWindow):
             QTimer.singleShot(0,self.naming.load_saved_preview)
 
     def refresh(self):
-        for page in (self.dashboard, self.game_manager, self.bgm, self.audio, self.reports,self.naming,self.playlists,self.resources):
+        for page in (self.dashboard, self.game_manager, self.bgm, self.audio, self.reports,self.naming,self.playlists,self.resources,self.extraction):
             page.refresh()
 
     def add_to_playlist(self,tracks):

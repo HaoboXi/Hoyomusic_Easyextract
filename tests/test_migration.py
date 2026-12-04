@@ -19,18 +19,18 @@ def test_migration_backup_and_preservation(tmp_path):
     v1_fixture(path)
     database=Database(path)
     backups=list(tmp_path.glob('*.bak'))
-    assert len(backups)==1
-    with sqlite3.connect(backups[0]) as con:
+    assert len(backups)==2
+    with sqlite3.connect(next(p for p in backups if '.v1-' in p.name)) as con:
         assert con.execute('PRAGMA user_version').fetchone()[0]==1
     with database.connect() as con:
-        assert con.execute('PRAGMA user_version').fetchone()[0]==2
+        assert con.execute('PRAGMA user_version').fetchone()[0]==3
         row=con.execute('SELECT * FROM bgm_tracks').fetchone()
         assert row['name_locked']==1 and row['display_name']=='剧情 ___ 逃跑刃的追逐'
         assert row['original_name']=='Story_test'
         assert con.execute('SELECT count(*) FROM favorites').fetchone()[0]==1
         assert con.execute('SELECT count(*) FROM playback_history').fetchone()[0]==1
     Database(path)
-    assert len(list(tmp_path.glob('*.bak')))==1
+    assert len(list(tmp_path.glob('*.bak')))==2
 
 
 def test_migration_failure_rolls_back(tmp_path,monkeypatch):

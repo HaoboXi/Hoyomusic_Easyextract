@@ -1,0 +1,1076 @@
+{
+  "job_id": "0c781c9e08b9461698e2b24eae65464d",
+  "output_root": "E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d",
+  "packages": 3,
+  "banks": 118,
+  "media_sources": 18,
+  "media_versions": 18,
+  "decoded": 18,
+  "event_rows": 600,
+  "bgm": 1,
+  "naming": {
+    "status": "preview",
+    "session_id": 1,
+    "project_id": 2,
+    "counts": {
+      "完整匹配": 1
+    },
+    "auto_applied": false
+  },
+  "failed": [
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0015.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\afe87648ac8c2cbd2afd192cd43373440b739e1b1543f98cd5a5a9bb4c0f1953.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0016.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\5acda04d58167154a78175d97f81510fb457985fedb1acec145c3002eb96b6a4.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0017.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\73ef73cca5b38a8d3786a7a8e55a243019956f187efb40bf09a9508ddb8741eb.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0018.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\5b0c0d64846382de9f91967f14d3781ad05121b9d55fbd677972602dec192255.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0019.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\58e34a1e7ef03e27012832ba7e59907e524db4c54fa53878b165fccae80c53ad.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0020.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\7031ecaccb95d65810b9b6c75672fbfa52d84e4edde9b55b816a410729ba2264.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0021.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\7a2f9b39af3efd3aa69c44cc98a78680b54d846676f36907eb2117997cb9a4be.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0022.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\22923ba1088e50f759e032213ec0e02a56b428aed77f6aa4e433617018ac4a46.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0023.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\b7c9c6a4c744dae923f172aa628ef394e794e2e11ae7c699e0f3e4da4fe179c8.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0024.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\10af195b3ae28f2a2f1dbae644ef34a4e7d387ffe03acd2f302d4aafd7423bde.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0025.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\2cd23ea01dc704fe5024e633327494451f9d92a8b9fe780f1d26c9787581043f.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0026.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\25f5082a0f678c2185d6e6037a9741360bc54b207107baba1d8e0bb192b1b5d2.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0027.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\c435b2762314e0ecc9e502acfb06e097ee1a780e128b867f7e8dd9e63c9174c4.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0028.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\f8d2b34315cbc432683a9d940d826380028abf19015319211358275884d5db74.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0029.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\d284a860a4133dee65062cea1cbd58469e35cf0a484deb9519813166a1616c7c.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0030.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\60d22fbd6aa03e87385177f710dde9147804252bad1fc3c61f986e8428faad90.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0031.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\e47c94880fd023deccfa9ebc65a07c3662d2bf6aac81b444a9c3af0ddb8e9888.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0032.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\79f1f4f2f2ccb98c70a5b04a0af54ec9d4434dd4c11e1ed16627ab64a78d207a.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0033.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\85de2f0bda330b0aba3704ffbe4f2540583f42218cfccf9cc9b68d5aa35a80a5.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0034.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\9b62a9628df73c89cbb9a25a4a821e0830440c21978f0154015900977cda1019.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0035.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\dd8c9e0201b1a3ea78eb55302fe6fbcbd855b22febaabd902fe592503c954443.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0036.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\3a6be2b54298832d455beb1b0cce0da2672ef31c42fb91a4064ac67344ff3eca.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0037.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\63dee57ff2d518219d1e673cd9ae38bcf5b4684c6f623395ded785b6103e77c0.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0038.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\e2983832de0d172e3526e910fc46d3b6f8233501813494bcb7ef3cf56eb289f4.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0039.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\6bdd96e8818b44e112f3ceba7482142253d7c237bc159e31212f10bb5ee3659d.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0040.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\4d6815cca07e4be6cee9090846c0b5d770aac3db611b4bb8b2b9e13e3ddbc269.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0041.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\0f863a1e5b3465aacf6960dd04db37a579cebc17774837f64b5746aabfe48f26.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0042.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\d582f7a77b13280c6c48d69a04440ec6ff9cdf5378cd7d24c37b43fc0d181f92.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0043.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\0549c1a92a4ee65e11497ea5b7e2d99f5afe4012c7e4afd597e269d565d3df25.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0044.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\1aa50c0798a834cba3c48f5bdcb2cf30e157dcc3de4830869ad9cf8cb168b481.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0045.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\c9134e1b8d948ac6bf1f06d50da23f820a40f1ac9da86f39fd2f02f44f80f05d.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0046.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\048832ded95b9bcfa7369590a9309f5d65f322c4502d53d64a5d5b9d8182c286.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0047.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\df96fd64de65b02e8be5cdf67cc08ca23136af0761ba5dfeb43d2362e3192909.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0048.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\c97648d86b006de6c70d818f39d2093f39a30bba59a038005e76d2526387302b.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0049.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\6c19111bba8b3692283cc73791804db8f9ab6a75b5d45c2774d2e7f2d5251ff0.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0050.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\29b469ac4c8ff21292f1f485d9c3bd5efa8ecc91d88b73620755a51035815efa.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0051.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\1006600ae5cf39d460abeb1fd99a3a30d11d5873d892121ff91262cdf16441d4.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0052.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\8f32bf19650882be5e30156039015fd09662ec3cc5de6d4430397dd19601c712.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0053.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\88ad2bbd055d1ed8e811f7a0156c263d714eb6e2a261abd9ad9312ad4aec46e2.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0054.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\e78f57706a6952ee5d1a39b8d4d233aa8fd4b3369cf78589b9633c4492f75501.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0055.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\8b38d73553f596192412db92738be102b1261134f32cb45917bd390c2395e82e.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0056.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\21c901a97f81606834aeca750958932495ef35ceace53ebaefb3761f7be5c707.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0057.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\f9d36f566e0e26809eba5d6e4b4b5e0cb0be0f9a4e20e459fd93dfe4f70db790.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0058.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\c567b927d693c6b8547427e4b5e4b79459c6bc09a79caa9cf0887d30469154e9.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0059.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\639ad9f4dd6cd8d252e1b71214100ee05f1246fcdc8bd892c8b6b2513cf4f6a7.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0060.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\771b1e2e62c1adfed3ddde8bc1d971ac78865cd9ce4cec12c27f69ea33d24afd.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0061.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\e910517998a6f950750335ea6f4a57af91a67f6c198fc7155c5c0b9cba4fd3bd.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0062.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\0c9aabe61e34583c00e7a823890bc7db60f6997f89866118a7f4e7315c64d1c1.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0063.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\b9e8fa01e79a7395719ed5db8ecb9129a12d5a7c09f25e5ea3aecfcccb0ca0e2.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0064.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\f526b2c9ff9e6be9112931a78ddc1b321b22b9bca28521644420bc16c6a5c959.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0065.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\775215933139197935e3464da7391368c2d6b8c2b7c549eac483c11d3c5d1a48.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0066.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\55bd1991256809fc1a44c71dd08d91d066ab02ea50f31cf8c094722bec39bddf.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0067.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\d9fc4906efa44e105a6524679c25c59b80fea81eb2e295aa4498a9812ea6c69d.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0068.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\644fce1777cd1ea1d9cb285ba80dd877b9c15ad58139f3fc3005d44f5bc1493b.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0069.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\9f58cba238bdf213ae73ec1a9998f582c820ccda1ebb0374091c4c12ead4aae7.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0070.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\ecf509b60f65100feefe947cdf11627cf8f3e3c513df32c15d23df47c999f781.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0071.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\6505491a9588d3a5946ac324f9292d1bfa0271703ecbc52e189919f4a489f469.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0072.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\8fa76e2e06e94a66af253f4cc456c15ee862cd1ee84120eeac452b7235b73571.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0073.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\1d3e9d80c3b944fe6c55ffc1ab41501f11f8b988b2042866f44f777b7a1c4bca.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0074.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\c74e736f5a6fa37dd95d30e2ff2ea70c1c89f4b5949fddd6e6e6a61d26079847.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0075.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\42d71cb993674d3189600d10eddf94d43959a4a331954b75f2156cb5b8d1c801.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0076.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\467286432884881a2319c772fda6fbb463c891ac385ecbd64e177beadcd28bed.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0077.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\cab84ed7fd9fd59506eccc23591aa17695dcf6377144f64d3cd7a3d7e2cab65e.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0078.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\92f075da37af293c24b5b883b29701a1b40ce1377018c07d24bd386a4d8c70d5.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0079.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\40c1bddb8e2759f11bcd823a8053349ba6ac1a734b85fb2dbff0bd8b7a5585bf.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0080.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\e6e4e4b0159af1883221ce0d82a5e22be0f21acb8b7e260e19c114c52b545f7d.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0081.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\30d49f7c353aa401a956e2344d6557fd1d206e7afc53cc6d4c1034e7477f70ea.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0082.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\4747ce4e42c1aa65534d22593eb6256aee1ee9533b5cae683e6420596f090298.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=228847~0083.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\8011f3e42d18d642e19f5cc8b405d62b9a7330760dc4fe3fb517d346e1c548b6.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=390099~0084.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\4b3790e02215b06cfbf1f09e6e346b82868d35fb0b5dae57d4617afefe3b7479.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=390099~0085.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\982b1873b0c009144284f88b3ce33f33da77a6e72687ffb06569196ba56215fc.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=390099~0087.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\668ed50fc230cee0eea79e02815fd78f4e0b08215a75986329116772c1740234.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=390099~0088.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\b50461b3802057833f660eb416667cb425a921a645aab1a450dc7d4814b252d9.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=390099~0089.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\a4ae570c195f57e99403ae46aae86ec02ae15df35897a30964b84edcb2c8bce3.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=390099~0090.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\f90a17b2a3d0018db942be204e8f0f4c5702947be16c17af3b88fc704f700cfb.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412261~0091.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\e645ca6c3ac883425bf97ef42fe8fbf1192476be46f44b87686aee2d6919e8db.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412261~0092.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\f8dc654f6dc5aa89eb18bbbdf8a767f29acf4fce5ae5a30b181deaaf82558d3d.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412261~0093.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\5dab567c7c1f8012f81b8fe56c25aeb86289f67c24c2da19b8b73d2f6912cd40.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412261~0094.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\edf1b319512dbc15163fe627d12e0480d910aa2c86b75d9e360d166299b02ba3.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412261~0095.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\74465bb436d28bc2ddfbfeacb646671c51d14a484e47697c6516fad6ecf015b6.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412261~0096.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\ef0c6c6fea9173fd2f786ba21c5b8c02ce8684cbacc1eaf74d1a3a1c98e4fa21.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412261~0097.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\14e02dd21974fd5f1bc3848f0f028a20d0de84654129d8bcd96a9d168143cda5.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412261~0098.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\8d2c752a50dca3db34743787e4ee7c324c095ef8cf16b3c07c15139c3bd53771.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412261~0099.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\2c1940166fc8085f4f078fdf577129f540eed309de7e2628d0ea7e1daab9ab25.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412261~0100.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\1da37e11f2754b2460188adb487ea709bcf64d13e06a33c8df6321c557cff1ce.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412261~0101.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\d2fbb8207594af3649b723258e2a7ef9428ce386294aec3a53dafb44861cb0ff.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412261~0102.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\bf0c6c93807c3a190e4f899c4fdd8f0259062b60653c02bbf4ff34f63fe068fd.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412261~0103.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\98108963e817b39d7983fd4a6993b98927956549a4a000604246bb35c1434107.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412261~0104.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\1352f1781d149c8dcbd83244800253ff782095a8be2a98a5c89ab3f1d2b0434d.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412261~0105.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\f84ec7b325ecde99e9191c5547b06e8d25508c3196e9b4eac3680e995c6acd37.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412261~0106.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\24d7602adc612c756338cf930e7cb0012f80e14c7471fe37a599f14a7b572c52.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412261~0107.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\fa41bc208ab6cc484fd76f1e38417d85c633c8e3c3aba38e34d4d5d995608afe.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412261~0108.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\4e79a3a4e195f993327b5a9d0a95f1c6e6216de766dfca9b915b2be5d6c342a1.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412261~0109.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\0d6682dfd997e928d280c85637b6ef265f7138f780e6c1a03b05e2cd2cc4bd47.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412261~0110.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\d80bcaeab1252ba35fe25046f233e28d8ad948b734d0a7ea6e0fd119f8bc9cc9.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412261~0111.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\c74eaf2440208ab1a5f51c56d2f11c8e2b9fecb8cd72f7b97cc360af50a38e3d.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412261~0112.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\5fe461113bd91584481856158a654ee52fdd982cae92845c34c600c65e86913b.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412261~0113.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\dde9565926bec4da00ac8a204d10b64772b7be3eb84085314f503031c6d5a25e.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412261~0114.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\e0edb41471245a056b2ed5f3b2814a3732b8bd202ee30f548a39cfcbbc47c791.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412261~0115.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\28949e5e67f2187d2e4255ff52700f3eb2a7936f48c3dc05c232906d6b92fcd2.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412261~0116.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\dbf0c366ca1eb3e57937e1057160d4c0c4d582beb90cdb4dbbc45c1c07273f2a.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412261~0117.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\1324e008db5f51cb2600672a1bdbd80e11151803864a0c784c9a06db3f83e75a.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412261~0118.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\cffd9b687e66b1e9463c12be913ade5ebbc377a97c697d9adc0b674dfa3bbcae.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412261~0119.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\2d1afe7a11ee4715113679ea08b8ad1946ed90163f7364a71d3d0fd2b075b6a9.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412261~0120.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\2376903674bb5feaa9a5b36370c801386fc1072e56ec4fc446bdfa03263d8267.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412261~0121.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\aa76203c72eb0d005cb5a791c61bd5968c82465e392f56bed8277fa69ea1b2b0.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412261~0122.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\51e20ced131a0168f0820bf603c69c08dea2c825afc1517bf8c729db7eaab59a.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412261~0123.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\7be5c00d5c9fd30c89b8733f24951d2ee591a3bf39ef3fad7bea9f340163802d.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412261~0124.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\33db4177d28adff19ce90a1ecab1c4111671ad843652bd54801af527dd181164.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412261~0125.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\0906c299374154f4780296f0b965ccbeedf9567fbe9d4227c46acc5c042cc8d2.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412261~0126.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\5e7b30a421fb2963f3b3273fd46437f2f0779b284089b8c93eadc5e873f6db21.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412261~0127.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\4ddca7ce89715ed950c4dc4e64c8fc1de0577ac9f9eb0d93855f8d294c30516c.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412261~0128.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\ca53b368876ea624ee468ff85e152f53f455e6b7a2a58b25dfed081a8338d726.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412261~0129.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\6f8f74f48dfa5d4b14791c86e9aaeef641cc29636f3ec3d9be3317ee0ad9c9ab.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412261~0130.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\17fd22836c15e1edae042e503c8bdb8cd2b437c5c7b80b1fa7dd7df9fbebb268.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412261~0131.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\0d2498eae5365790c1b58686c4d37939218ba1e5a63b6dd8e1282a8f3aec255b.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412261~0132.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\a48ee069b3624e088186f83e16314d512488620dba96abf63cb8ce43f4aca4af.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412261~0133.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\533ba0347f6e46c582bef8c83052e95457022c5d345ae759ae1dcffbc9de44a7.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412261~0134.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\a7618891c8ee2c9687c8e2e66350e5f8d2491357f664ff3638a1a233f4dba8ec.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412261~0135.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\82bed1704a41c6812984b6fc3ed321abac14b217d581fc4988f541fdc32c01f8.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412261~0136.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\1aceaccc7972a9692c6653fb16c0a9619cfbdf7cbbd7df26f3cb12180df00384.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412261~0137.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\a68d84681dcf74185fff76d1eaae78932ce50d693394f469db360a35450572b8.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412261~0138.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\a16127587262dc42a8ffdd8dcd0a91a21e71d027556929199b0f28f15695624b.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412261~0139.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\af837042d9773d2d69bfa3f4138cbca8eb6c820f308b579c110cde1b81e17ecc.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412261~0140.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\2f1bd285f1718ad3d45abcc18466b7c0e5c32de13792ae599572bd62762ccb7d.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412261~0141.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\8ae3e8c651f0dd3051f105814bf3330c0c19ef8469b20fb51cab4d06a5726022.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412261~0142.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\27c342e114c0e3f6992311c8b28b01db4a83b38f5ea3d327285cc0188bb058bf.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412261~0143.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\def08681c36f7055729684a99084af2e48ac9fb695f5669103ec2703733eb9be.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412294~0144.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\07d6ebb22f104aff7f60da6e203722eddd306ac5a7708a4aa0072c7b7718ce80.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412294~0145.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\bdc4ed499d6d526d020db7b6814410cb36589b60546db8f692e34cd75ec30b62.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412294~0146.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\f22a86ac49539fcc5d4ec51db5c64050d057d3138918208050fe89360845abdc.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412294~0147.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\e187cc274e737160c1f5ef24aff258b08fcd90bbc393a08a4f7121c42f5173eb.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412294~0148.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\45d3103f1d48ac436c4ab7a0463726d73785ca5f6dd84436adf05dc46ff6098d.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412294~0149.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\5268294c4e447e43f22bd4350eb030e3ef27073405f6c64618ae0b6d9a018315.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412294~0150.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\82f5abb7f26692eba7f2747907c145c2f128d927c86774ce193b1fc46447a0f4.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412294~0151.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\3615e1aa67ca99803ec23027deb5e4aa1f4570aede9dfd8231275da3aca2133f.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412294~0152.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\96e3811a0c9721f0b1f44098637552141453a0e3d99767808af970c7ec5cf2cd.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412294~0153.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\736943517113ea4a5bad4dc383682437a3e52fa1394acb4b723c2e847407ae06.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412294~0154.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\8c3e5329645519f20cbf76689ab0df21f2764b7d645e1492fc3a98319d8c2aee.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412294~0155.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\79242c2267a6dafc354043910fb161e7ccaff483a0a9f1d28e5471507fb72926.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412294~0156.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\82bc5de65ea77ec65d619851f3f647679809a819ab20193976bd82115c18bd86.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412294~0157.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\f2902323208b2b2db0a9bcce77d363e6898339783a7b3c5b108dde7a77dcb3a6.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412294~0158.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\36ca60108c4430a45441e5cbf7993d034f06fde50fd51d41fef135ff75cee7cd.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412294~0159.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\7485902b03010a99887b0fc844c35bed370eef4da8a2ffec257927b1b805b0c2.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412294~0160.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\c3329fca2724dd739bffce1bcae433a2f333bf12acc5a06748746fc69481c476.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412294~0161.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\2656e7e5f708fb51fccf779ed13f6275ce1fc6cb0c7e07eb4abb959e78c37219.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412294~0162.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\9f3546028892a43547f0d1908656011de9533a0330136aa1d750a4dd040a2fc9.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412294~0163.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\cf602ef5bf1bc1a3741bf6e4b23c1a04195513127c083cc31bb8ba856c59657e.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412294~0164.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\5713e97fcb825bffb86dd8ecfa3712073eeca916bc7c7cdb29c7a79f841d0f40.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412294~0165.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\983fefee849c8aef31b7262ee520e8c728ecd7efaade31d47020d5c941b31971.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412294~0166.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\22f0d00419c7a3fe4b307c296271bd7f2715b5b75e2b923d382936ed5865df66.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412294~0167.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\5d09b64459630888b48f0d48d1ab84d51345abb38b65f88c9339e3cdc858ac7c.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412294~0168.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\c26b187e521b7d42a60c7d5a7e10290599241463816a2da96acd71fa15ae3021.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412294~0169.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\147cc8907d8e25e016abaf6ab479f82431381ec359880de83e74f652cf2f4905.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412294~0170.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\b98030f90f805c8de05073da1ad5022907a978afbfedddb1a5f40c3a68a121f1.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412294~0171.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\7cd5e46b8579f084e7338dced716f08d0d54a63dc2721273caff6335326cd401.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412294~0172.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\26cbdd36f3646b60843af16a321dda13e38cbdda060b2beb7904fd69a9a19b45.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412294~0173.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\533321341a0f5d282421a643422bdd65f3da9be659ff1875efa6d43ff646b164.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412294~0174.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\85109214db178268076da1a562ad7e7a6311fc42cd6de52b6812d4e157013b6b.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412294~0175.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\69c9e7ec13282ddbbc352b868d9a0df5cf248d4d837f233fb7de39b97f28790c.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412294~0176.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\83b8b5ccf10bf02901354aaaff7c4ad3ec73ec7bbea37ba8f86f42b726056d71.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412294~0177.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\eb6492ce8300640764abc4f253c36a71e2e56eeee21585e92046714f9b64781e.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412294~0178.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\512a78afb74e40c5866e1555e55f68e99d786952d898c9e908541fe0cbbf987c.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412294~0179.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\aedfb11ee19ff8173243edd45a9f802efeb9ec7b026e80afcfd9e1df8c3d6f15.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412294~0180.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\10dc26381217e2c86898b1d9d926288356866ff583d7c6e6b7f588ade5945eb9.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412294~0181.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\9ae562139fb17bc39dc50f773605d9f937980d53248f25f64111ff04943a47a7.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412294~0182.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\fb675ac88500dfafd1e9cf69a24df090e94a118bef697665ecf6515979429532.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "2873531024-0005-event (1819265446=412294~0183.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\bd3847f27f455f699c53a9ed3ccd7763b4dedac8753243b4b7e71e6d53cb2307.log"
+    },
+    {
+      "stage": "TXTP_RENDERING",
+      "item": "SB_InteractiveMusic447650642-0663-musics~0184.txtp",
+      "status": "failed",
+      "error": "工具失败 exit=1, reason=NormalExit；日志 E:\\HOYOmusic_extractor\\artifacts\\v03-standalone-output\\NexusAnima\\build-3189147\\0c781c9e08b9461698e2b24eae65464d\\logs\\txtp-meta\\9927b4f8ee247c78e7bc35bc512a47196ff73b442eab14e3f72b7f87f83b860d.log"
+    }
+  ],
+  "skipped_checkpoints": 122,
+  "status": "部分完成",
+  "imports": [
+    {
+      "project_id": 1,
+      "kind": "full"
+    },
+    {
+      "project_id": 2,
+      "kind": "bgm"
+    }
+  ],
+  "verification": {
+    "standalone": true,
+    "cancel_status": "已取消",
+    "reference_wav_hash_matches": 18,
+    "sqlite_objects": {
+      "CAkActionPlay": 46,
+      "CAkActionStop": 2,
+      "CAkActorMixer": 42,
+      "CAkAttenuation": 4,
+      "CAkAudioDevice": 2,
+      "CAkAuxBus": 12,
+      "CAkBus": 147,
+      "CAkEvent": 49,
+      "CAkFxCustom": 9,
+      "CAkFxShareSet": 38,
+      "CAkMusicRanSeqCntr": 159,
+      "CAkMusicSegment": 267,
+      "CAkMusicSwitchCntr": 23,
+      "CAkMusicTrack": 292,
+      "CAkRanSeqCntr": 1,
+      "CAkSound": 14
+    },
+    "sqlite_txtp": {
+      "excluded": 14,
+      "failed": 169,
+      "rendered": 1
+    }
+  }
+}

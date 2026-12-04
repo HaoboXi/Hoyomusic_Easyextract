@@ -10,3 +10,7 @@ dist/
 artifacts/
 backups/
 *.bak
+tools/bin/
+tools/runtime/
+tools/local-tools.json
+extracted/

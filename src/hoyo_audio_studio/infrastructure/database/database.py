@@ -1,7 +1,7 @@
 """Connections belong to the calling thread; migrations are versioned."""
 import json
 import sqlite3
-from contextlib import contextmanager
+from contextlib import contextmanager, closing
 from pathlib import Path
 
 SCHEMA = """
@@ -45,11 +45,22 @@ class Database:
                 import uuid
                 from .migrations import MIGRATION_2, execute_statements
                 backup = self.path.with_name(self.path.name + '.v1-' + datetime.now().strftime('%Y%m%d-%H%M%S') + '-' + uuid.uuid4().hex[:6] + '.bak')
-                with sqlite3.connect(backup) as target:
+                with closing(sqlite3.connect(backup)) as target:
                     con.backup(target)
                 con.execute('BEGIN IMMEDIATE')
                 execute_statements(con, MIGRATION_2)
-            elif version != 2:
+                con.commit()
+                version=2
+            if version==2:
+                from datetime import datetime
+                import uuid
+                from .migrations import MIGRATION_3,execute_statements
+                backup=self.path.with_name(self.path.name+'.v2-'+datetime.now().strftime('%Y%m%d-%H%M%S')+'-'+uuid.uuid4().hex[:6]+'.bak')
+                with closing(sqlite3.connect(backup)) as target:
+                    con.backup(target)
+                con.execute('BEGIN IMMEDIATE')
+                execute_statements(con,MIGRATION_3)
+            elif version != 3:
                 raise RuntimeError(f"不支持的数据库版本：{version}")
 
     @contextmanager

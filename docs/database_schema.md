@@ -28,3 +28,7 @@
 当前目录作为资源快照边界；游戏更新后建议导入独立版本目录。重新导入采用 UPSERT，不按 Media ID 覆盖其他内容。尚未提供自动识别游戏版本和消失资源的全库同步删除。
 
 同一资源路径对应一个 audio_files 记录；当前提取工程的 WAV 名包含 ID 与哈希前缀，因此六组冲突不会合并。源 payload_sha256 和 WAV sha256 分开保存，不能相互替代。
+
+## V0.3 Schema 3
+
+新增 extraction_jobs、extraction_stages、extraction_checkpoints、extraction_artifacts、extraction_errors、extraction_imports；extraction_objects 保存完整 HIRC 字段（按任务/Bank/对象/类型幂等），extraction_txtp 保存 TXTP 文件哈希和处理状态。原有业务表保留。详见 checkpoint_recovery.md。

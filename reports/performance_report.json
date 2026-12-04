@@ -1,0 +1,20 @@
+{
+  "source_acceptance_seconds": 35.9165472984314,
+  "includes": [
+    "scan all installed packages",
+    "small subset extraction",
+    "real cancellation/resume",
+    "source safety",
+    "database import",
+    "naming preview",
+    "screenshots"
+  ],
+  "selected_input_bytes": 2020272,
+  "output_bytes": 66102431,
+  "decoded": 18,
+  "full_extraction_performance": "not run; awaiting approval",
+  "peak_memory": "not measured",
+  "standalone_acceptance_seconds": 37.53421115875244,
+  "standalone_output_bytes": 66153148,
+  "standalone_distribution_bytes": 205452186
+}

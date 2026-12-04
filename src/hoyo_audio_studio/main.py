@@ -12,10 +12,11 @@ from hoyo_audio_studio.infrastructure.database.database import Database
 
 
 def main():
-    parser = argparse.ArgumentParser(description='Hoyo Audio Studio V0.1.0')
+    parser = argparse.ArgumentParser(description='Hoyo Audio Studio V0.3.0')
     parser.add_argument('--import-path', help='启动后在后台导入现有工程或 BGM 目录')
     parser.add_argument('--smoke-ms', type=int, help='自动关闭时间，用于打包启动测试')
     parser.add_argument('--verification-spec',help='显式运行带外部资源清单的集成验证（JSON）')
+    parser.add_argument('--extraction-spec',help='显式提供小包验收 JSON，含工具、游戏和输出路径')
     args = parser.parse_args()
     paths = AppPaths.default()
     paths.ensure()
@@ -55,6 +56,12 @@ def main():
         from .application.verification_runtime import run_validation
         spec=json.loads(Path(args.verification_spec).read_text(encoding='utf-8'))
         QTimer.singleShot(200,lambda:run_validation(window,spec))
+    if args.extraction_spec:
+        import json
+        from pathlib import Path
+        from .application.extraction_verification import run_extraction_validation
+        spec=json.loads(Path(args.extraction_spec).read_text(encoding='utf-8-sig'))
+        QTimer.singleShot(200,lambda:run_extraction_validation(window,spec))
     code=app.exec()
     return getattr(window,'validation_status',code)
 

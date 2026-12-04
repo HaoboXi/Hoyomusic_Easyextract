@@ -91,5 +91,5 @@ class SettingsPage(QWidget):
         layout.addWidget(cache)
         update_cache_stats()
         self.update_cache_stats=update_cache_stats
-        layout.addWidget(BodyLabel('Hoyo Audio Studio V0.2.0\n本软件为独立开发的非官方工具，与 HoYoverse 无隶属关系。\n用户应遵守适用的版权及服务条款。\nQFluentWidgets 使用 GPLv3；许可证说明见项目 LICENSES 目录。'))
+        layout.addWidget(BodyLabel('Hoyo Audio Studio V0.3.0\n本软件为独立开发的非官方工具，与 HoYoverse 无隶属关系。\n用户应遵守适用的版权及服务条款。\nQFluentWidgets 使用 GPLv3；许可证说明见项目 LICENSES 目录。'))
         layout.addStretch()

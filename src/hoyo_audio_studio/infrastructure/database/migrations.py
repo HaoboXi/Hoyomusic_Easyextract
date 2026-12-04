@@ -38,3 +38,16 @@ def execute_statements(con, script):
             statement = ''
     if statement.strip():
         raise ValueError('Incomplete migration statement')
+
+
+MIGRATION_3 = """
+CREATE TABLE extraction_jobs(id TEXT PRIMARY KEY,game_id TEXT NOT NULL,game_root TEXT NOT NULL,output_root TEXT NOT NULL,plan TEXT NOT NULL,status TEXT NOT NULL,stage TEXT NOT NULL DEFAULT '',owner_pid INTEGER,created_at TEXT DEFAULT CURRENT_TIMESTAMP,updated_at TEXT DEFAULT CURRENT_TIMESTAMP,error TEXT NOT NULL DEFAULT '');
+CREATE TABLE extraction_stages(job_id TEXT REFERENCES extraction_jobs(id) ON DELETE CASCADE,stage_id TEXT,status TEXT,completed INTEGER DEFAULT 0,total INTEGER DEFAULT 0,started_at TEXT,finished_at TEXT,PRIMARY KEY(job_id,stage_id));
+CREATE TABLE extraction_checkpoints(job_id TEXT REFERENCES extraction_jobs(id) ON DELETE CASCADE,stage_id TEXT,item_key TEXT,input_fingerprint TEXT NOT NULL,tool_signature TEXT NOT NULL,parameters TEXT NOT NULL,status TEXT NOT NULL,started_at TEXT,finished_at TEXT,error TEXT NOT NULL DEFAULT '',data TEXT NOT NULL DEFAULT '{}',PRIMARY KEY(job_id,stage_id,item_key));
+CREATE TABLE extraction_artifacts(id INTEGER PRIMARY KEY,job_id TEXT REFERENCES extraction_jobs(id) ON DELETE CASCADE,stage_id TEXT,item_key TEXT,path TEXT NOT NULL,size INTEGER NOT NULL,sha256 TEXT NOT NULL,UNIQUE(job_id,stage_id,item_key,path));
+CREATE TABLE extraction_errors(id INTEGER PRIMARY KEY,job_id TEXT REFERENCES extraction_jobs(id) ON DELETE CASCADE,stage_id TEXT,item_key TEXT,kind TEXT,error TEXT,created_at TEXT DEFAULT CURRENT_TIMESTAMP);
+CREATE TABLE extraction_imports(job_id TEXT REFERENCES extraction_jobs(id) ON DELETE CASCADE,project_id INTEGER REFERENCES library_projects(id) ON DELETE CASCADE,kind TEXT,PRIMARY KEY(job_id,project_id));
+CREATE TABLE extraction_objects(job_id TEXT REFERENCES extraction_jobs(id),bank_id TEXT,object_id TEXT,object_type TEXT,data TEXT,PRIMARY KEY(job_id,bank_id,object_id,object_type));
+CREATE TABLE extraction_txtp(job_id TEXT REFERENCES extraction_jobs(id),path TEXT,sha256 TEXT,status TEXT,PRIMARY KEY(job_id,path));
+PRAGMA user_version=3;
+"""

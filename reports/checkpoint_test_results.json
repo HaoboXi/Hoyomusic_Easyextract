@@ -1,0 +1,24 @@
+{
+  "tests": [
+    {
+      "test": "tests.test_extraction_v03.test_v2_migration_failure_rolls_back",
+      "seconds": "0.137",
+      "status": "passed"
+    },
+    {
+      "test": "tests.test_migration.test_migration_backup_and_preservation",
+      "seconds": "0.092",
+      "status": "passed"
+    },
+    {
+      "test": "tests.test_migration.test_migration_failure_rolls_back",
+      "seconds": "0.087",
+      "status": "passed"
+    }
+  ],
+  "real_cancel_status": "已取消",
+  "real_resume_skipped": 122,
+  "source_acceptance": "reports/source_v03_acceptance.json",
+  "standalone_cancel_status": "已取消",
+  "standalone_resume_skipped": 122
+}

@@ -1,3 +1,13 @@
+# Hoyo Audio Studio V0.3.0
+
+启动：`dist/v0.3.0/run.dist/HoyoAudioStudio.exe`，请保留整个目录。也可双击根目录“启动 V0.3.cmd”。
+
+资源提取工作台：选择 Nexus Anima 游戏目录与独立输出父目录 → 首次配置已有 wwiser（由内置 Python 执行）→ 扫描 → 预览计划 → 确认执行。支持逐包/逐媒体检查点、取消恢复、历史日志、校验、SQLite 入库与命名预览；不自动应用名称。
+
+[V0.3 开发报告](docs/v0.3_development_report.md)、[测试报告](docs/v0.3_test_report.md)、[完整提取计划](reports/full_extraction_plan.md)。全量尚未执行，等待用户确认。
+
+V0.2 命名、歌单、导出、播放与资源管理保持可用。以下为此前使用说明：
+
 # Hoyo Audio Studio · V0.2.0
 
 Hoyo 音乐专属提取器：Windows 原生音乐识别与资源管理工具。继续使用 PySide6、QFluentWidgets、Qt Multimedia 和 SQLite，将已经验证的 BGM 配置识别流程接入正式工作台。

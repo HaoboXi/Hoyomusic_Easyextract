@@ -1,0 +1,27 @@
+{
+  "original_path": "C:\\Users\\esheep_coder\\AppData\\Local\\HoyoAudioStudio\\library.sqlite3",
+  "original_schema": 2,
+  "tested_schema": 3,
+  "before": {
+    "bgm_tracks": 163,
+    "media_versions": 12696,
+    "media_sources": 13712,
+    "banks": 4105,
+    "event_mapping": 10297,
+    "playlists": 0,
+    "playlist_items": 0,
+    "favorites": 0
+  },
+  "after": {
+    "bgm_tracks": 163,
+    "media_versions": 12696,
+    "media_sources": 13712,
+    "banks": 4105,
+    "event_mapping": 10297,
+    "playlists": 0,
+    "playlist_items": 0,
+    "favorites": 0
+  },
+  "all_names_and_locks_unchanged": true,
+  "original_database_written": false
+}

@@ -1,0 +1,10 @@
+{
+  "version": "0.3.0",
+  "compiler": "Nuitka 4.4.1 / MSVC cl 14.3",
+  "executable": "E:\\HOYOmusic_extractor\\dist\\v0.3.0\\run.dist\\python.exe",
+  "sha256": "a0c27065e48e839448304c3e8612d0b71428fd7fc1906c9d3d60aeb40c29935f",
+  "standalone_acceptance": "passed",
+  "path_without_system_python": "E:\\HOYOmusic_extractor\\dist\\v0.3.0\\run.dist\\PySide6;E:\\HOYOmusic_extractor\\dist\\v0.3.0\\run.dist;C:\\Windows\\System32",
+  "local_tools_config_bundled": false,
+  "previous_version_preserved": true
+}

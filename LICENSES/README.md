@@ -11,3 +11,5 @@ PySide6 / Qt / shiboken6：Qt for Python 的社区/商业许可体系，相关�
 NumPy：BSD-3-Clause；Python：PSF；pytest：MIT；pytest-qt：MIT；Nuitka：Apache-2.0；PySideSix-Frameless-Window：以安装发行包的许可证为准。测试工具不属于运行时 UI 功能。
 
 本仓库不复制游戏音频、原始配置或提取工具二进制。独立应用打包结果也不包含用户 9.18 GB 游戏资源。
+
+V0.3 本地独立包额外附带 audscan、vgmstream/DLL 与隔离 CPython 运行时，许可证在 tools/bin/* 和 tools/runtime/LICENSE.txt。wwiser 须用户显式配置；发行限制见 docs/tool_dependency.md。

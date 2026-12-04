@@ -38,7 +38,7 @@ def test_snapshot_diffs_are_explicit_test_data():
     assert '不证明' in diff['说明']
 
 
-def test_adapter_plan_and_unimplemented_execution(tmp_path):
+def test_adapter_discovery_inventory_requires_verified_execution_plan(tmp_path):
     game=tmp_path/'game/NexusAnima_Data'
     package=game/'StreamingAssets/Audio/Pck/example.pck'
     package.parent.mkdir(parents=True)
@@ -47,6 +47,6 @@ def test_adapter_plan_and_unimplemented_execution(tmp_path):
     adapter=NexusAnimaAdapter()
     plan=adapter.create_extraction_plan(ExtractionOptions(game,tmp_path/'output'))
     assert not plan.execution_supported and len(plan.packages)==1
-    with pytest.raises(NotImplementedError):adapter.extract_audio(plan)
+    with pytest.raises(ValueError):adapter.extract_audio(plan)
     with pytest.raises(ValueError):adapter.create_extraction_plan(ExtractionOptions(game,game/'output'))
     with pytest.raises(ValueError):adapter.analyze_events(ExtractionResult('other',tmp_path,True))
