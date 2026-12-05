@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "event_core_relations": 10297,
+  "music_segment_relations": 2610,
+  "non_music_parents_mislabeled": 0,
+  "database_already_correct": true,
+  "raw_hirc_preserved": true,
+  "final_publication_verified": true
+}

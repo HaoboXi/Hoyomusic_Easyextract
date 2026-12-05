@@ -78,7 +78,14 @@ class ProcessRunner:
             try:
                 process.start()
                 if not process.waitForStarted(10000):raise ProcessFailure(process.errorString())
-                tree=ProcessTree(int(process.processId()))
+                try:
+                    tree=ProcessTree(int(process.processId()))
+                except ProcessFailure as error:
+                    # A very short-lived CLI can exit between waitForStarted and
+                    # AssignProcessToJobObject. Never accept a still-running,
+                    # unmanaged process, and still check its real exit result.
+                    if process.state()!=QProcess.ProcessState.NotRunning and not process.waitForFinished(100):raise
+                    stream.write(json.dumps({'notice':'exited_before_job_attachment','reason':str(error)})+'\n');stream.flush()
                 while process.state()!=QProcess.ProcessState.NotRunning:
                     checkpoint(cancel)
                     if time.monotonic()-start>timeout:raise ProcessTimeout(f'工具运行超时（{timeout}s）：{program}')

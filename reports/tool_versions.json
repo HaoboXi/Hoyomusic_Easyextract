@@ -1,32 +1,32 @@
 {
   "audscan": {
     "status": "ready",
-    "path": "E:\\HOYOmusic_extractor\\dist\\v0.3.0\\run.dist\\tools\\bin\\audscan\\audscan.exe",
+    "path": "E:\\HOYOmusic_extractor\\dist\\v0.4.0\\run.dist\\tools\\bin\\audscan\\audscan.exe",
     "version": "audscan 0.1.0",
     "sha256": "fe2ef041a099fed1bae29cd0bd4c9fd5ef5b2a583e1ff0bc7ee914ba86630741",
-    "signature": "1e4cad9a4fcb210072f9ced79d63c22031ec2902529bceffa9b782a691dd5de3",
+    "signature": "5fa68dd3f7657e6e07a09cfab0af153bd97dc30b0212f7d599722731f4ad1975",
     "files": {
-      "E:\\HOYOmusic_extractor\\dist\\v0.3.0\\run.dist\\tools\\bin\\audscan\\audscan.exe": "fe2ef041a099fed1bae29cd0bd4c9fd5ef5b2a583e1ff0bc7ee914ba86630741"
+      "E:\\HOYOmusic_extractor\\dist\\v0.4.0\\run.dist\\tools\\bin\\audscan\\audscan.exe": "fe2ef041a099fed1bae29cd0bd4c9fd5ef5b2a583e1ff0bc7ee914ba86630741"
     },
     "license": "see bundled tool licenses"
   },
   "vgmstream": {
     "status": "ready",
-    "path": "E:\\HOYOmusic_extractor\\dist\\v0.3.0\\run.dist\\tools\\bin\\vgmstream\\vgmstream-cli.exe",
+    "path": "E:\\HOYOmusic_extractor\\dist\\v0.4.0\\run.dist\\tools\\bin\\vgmstream\\vgmstream-cli.exe",
     "version": "vgmstream CLI decoder r2168 (Oct 25 2026)",
     "sha256": "10fb0691538d3133f0115a071f89775fc99f32210b7e5991cfc3c2869247e4b2",
-    "signature": "6bf7d95f97831ec22d67ce9572a42d863d09da5cae96817bb9bafc2c7e8eb1ea",
+    "signature": "63a6b07c7a1c2976eac7b3eb5e229475b967fcf4e46571046d28d4488dfc7093",
     "files": {
-      "E:\\HOYOmusic_extractor\\dist\\v0.3.0\\run.dist\\tools\\bin\\vgmstream\\vgmstream-cli.exe": "10fb0691538d3133f0115a071f89775fc99f32210b7e5991cfc3c2869247e4b2",
-      "E:\\HOYOmusic_extractor\\dist\\v0.3.0\\run.dist\\tools\\bin\\vgmstream\\avcodec-vgmstream-63.dll": "047342e36b7f50c9d64e72a9b4b1b18df86e2fc32d6095a189ca361699df166f",
-      "E:\\HOYOmusic_extractor\\dist\\v0.3.0\\run.dist\\tools\\bin\\vgmstream\\avformat-vgmstream-63.dll": "6011518f5614582f14fc412fbf2d5192317b0586bcb8adfe1995320cb7227a0b",
-      "E:\\HOYOmusic_extractor\\dist\\v0.3.0\\run.dist\\tools\\bin\\vgmstream\\avutil-vgmstream-61.dll": "216ccd7ed4dbe224219420eff7d05f62adf1e94105eeaf3b2b6df8a63085caa0",
-      "E:\\HOYOmusic_extractor\\dist\\v0.3.0\\run.dist\\tools\\bin\\vgmstream\\libcelt-0061.dll": "542254723d9100f91cbf18e41c4aff80287c22a9859e9e545c413d984df440ad",
-      "E:\\HOYOmusic_extractor\\dist\\v0.3.0\\run.dist\\tools\\bin\\vgmstream\\libcelt-0110.dll": "bfcc51d865bb3b6a2793381bf535f23ec423feb722b46333fa8556ccdcafa61a",
-      "E:\\HOYOmusic_extractor\\dist\\v0.3.0\\run.dist\\tools\\bin\\vgmstream\\libmpg123-0.dll": "018e6833088b3fc7d9a97c3f45abb5f9f947f7c46de4f17fddf423f430fa70fa",
-      "E:\\HOYOmusic_extractor\\dist\\v0.3.0\\run.dist\\tools\\bin\\vgmstream\\libspeex-1.dll": "04dbc85fcec6c54671535bf39937a70f2dd040a81ad670a0b84de6ca17b39bff",
-      "E:\\HOYOmusic_extractor\\dist\\v0.3.0\\run.dist\\tools\\bin\\vgmstream\\libvorbis.dll": "5f330a20b19b3c70dc43eedcc95891e65940fca04a77155c573efcdd4c2ca665",
-      "E:\\HOYOmusic_extractor\\dist\\v0.3.0\\run.dist\\tools\\bin\\vgmstream\\swresample-vgmstream-7.dll": "6de31a1b0caf676a6ebffceb9f540232db312773e97108cd93967e8a280da96e"
+      "E:\\HOYOmusic_extractor\\dist\\v0.4.0\\run.dist\\tools\\bin\\vgmstream\\vgmstream-cli.exe": "10fb0691538d3133f0115a071f89775fc99f32210b7e5991cfc3c2869247e4b2",
+      "E:\\HOYOmusic_extractor\\dist\\v0.4.0\\run.dist\\tools\\bin\\vgmstream\\avcodec-vgmstream-63.dll": "047342e36b7f50c9d64e72a9b4b1b18df86e2fc32d6095a189ca361699df166f",
+      "E:\\HOYOmusic_extractor\\dist\\v0.4.0\\run.dist\\tools\\bin\\vgmstream\\avformat-vgmstream-63.dll": "6011518f5614582f14fc412fbf2d5192317b0586bcb8adfe1995320cb7227a0b",
+      "E:\\HOYOmusic_extractor\\dist\\v0.4.0\\run.dist\\tools\\bin\\vgmstream\\avutil-vgmstream-61.dll": "216ccd7ed4dbe224219420eff7d05f62adf1e94105eeaf3b2b6df8a63085caa0",
+      "E:\\HOYOmusic_extractor\\dist\\v0.4.0\\run.dist\\tools\\bin\\vgmstream\\libcelt-0061.dll": "542254723d9100f91cbf18e41c4aff80287c22a9859e9e545c413d984df440ad",
+      "E:\\HOYOmusic_extractor\\dist\\v0.4.0\\run.dist\\tools\\bin\\vgmstream\\libcelt-0110.dll": "bfcc51d865bb3b6a2793381bf535f23ec423feb722b46333fa8556ccdcafa61a",
+      "E:\\HOYOmusic_extractor\\dist\\v0.4.0\\run.dist\\tools\\bin\\vgmstream\\libmpg123-0.dll": "018e6833088b3fc7d9a97c3f45abb5f9f947f7c46de4f17fddf423f430fa70fa",
+      "E:\\HOYOmusic_extractor\\dist\\v0.4.0\\run.dist\\tools\\bin\\vgmstream\\libspeex-1.dll": "04dbc85fcec6c54671535bf39937a70f2dd040a81ad670a0b84de6ca17b39bff",
+      "E:\\HOYOmusic_extractor\\dist\\v0.4.0\\run.dist\\tools\\bin\\vgmstream\\libvorbis.dll": "5f330a20b19b3c70dc43eedcc95891e65940fca04a77155c573efcdd4c2ca665",
+      "E:\\HOYOmusic_extractor\\dist\\v0.4.0\\run.dist\\tools\\bin\\vgmstream\\swresample-vgmstream-7.dll": "6de31a1b0caf676a6ebffceb9f540232db312773e97108cd93967e8a280da96e"
     },
     "license": "see bundled tool licenses"
   },
@@ -35,7 +35,7 @@
     "path": "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser.py",
     "version": "wwiser v20260808 - Wwise .bnk parser by bnnm",
     "sha256": "6a12fb9ba8ae3dc0724bfdcbf1ab1657e39e9c60e6bea091275cf044e3267323",
-    "signature": "2639722bd71d0691b0ad70f737c2a0bd917b61bbc35dc2661ea63a40c257f7fb",
+    "signature": "1237d149e5c8801709b5447a1661dc8cecc05dc10d28378f192375aac97b0bd6",
     "files": {
       "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser.py": "6a12fb9ba8ae3dc0724bfdcbf1ab1657e39e9c60e6bea091275cf044e3267323",
       "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\__init__.py": "9f70f30f47836cb65698c94675a43ebe7d78b00fdf00a43a6df76db67d08589a",
@@ -125,11 +125,11 @@
       "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\wlogs.py": "9977831316d05d5aabe6b82d195714bd051d1e34379c46972e9401839a78f339",
       "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\wtests.py": "56b6f1574f7cf4b21e6dbaafa5ffc5683e0a9cd40ffdaa1a1258385a19a4e303",
       "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\wversion.py": "b6ff67e84109477162b43790f42dcc65e1250f87d063a2d8c0f177e657b7447d",
-      "E:\\HOYOmusic_extractor\\dist\\v0.3.0\\run.dist\\tools\\runtime\\python3.dll": "f01ce0f091b3f7660cc9a00a96d508ec3076ccd13a045d09d09443effe57f5cf",
-      "E:\\HOYOmusic_extractor\\dist\\v0.3.0\\run.dist\\tools\\runtime\\python312.dll": "7e5b70f491585c51a309e7de9d03f0258dbacabb853e7db44f85dda24e54d7e2",
-      "E:\\HOYOmusic_extractor\\dist\\v0.3.0\\run.dist\\tools\\runtime\\vcruntime140.dll": "f18b2e10bce61f9d9b721561c165c4d2486b30fc486d62d5a6e45ed76049c252",
-      "E:\\HOYOmusic_extractor\\dist\\v0.3.0\\run.dist\\tools\\runtime\\vcruntime140_1.dll": "fe4f518343d41037b301396397b19be2ecf6afecc2ab4b965fbf6579c092b8dd",
-      "E:\\HOYOmusic_extractor\\dist\\v0.3.0\\run.dist\\tools\\runtime\\python.exe": "8b3dd06c02d038c4cc10a0dd132285a7b07bed5e4e6c20251c896105c69e266a"
+      "E:\\HOYOmusic_extractor\\dist\\v0.4.0\\run.dist\\tools\\runtime\\python3.dll": "f01ce0f091b3f7660cc9a00a96d508ec3076ccd13a045d09d09443effe57f5cf",
+      "E:\\HOYOmusic_extractor\\dist\\v0.4.0\\run.dist\\tools\\runtime\\python312.dll": "7e5b70f491585c51a309e7de9d03f0258dbacabb853e7db44f85dda24e54d7e2",
+      "E:\\HOYOmusic_extractor\\dist\\v0.4.0\\run.dist\\tools\\runtime\\vcruntime140.dll": "f18b2e10bce61f9d9b721561c165c4d2486b30fc486d62d5a6e45ed76049c252",
+      "E:\\HOYOmusic_extractor\\dist\\v0.4.0\\run.dist\\tools\\runtime\\vcruntime140_1.dll": "fe4f518343d41037b301396397b19be2ecf6afecc2ab4b965fbf6579c092b8dd",
+      "E:\\HOYOmusic_extractor\\dist\\v0.4.0\\run.dist\\tools\\runtime\\python.exe": "8b3dd06c02d038c4cc10a0dd132285a7b07bed5e4e6c20251c896105c69e266a"
     },
     "license": "external configuration required; no redistribution license supplied"
   }

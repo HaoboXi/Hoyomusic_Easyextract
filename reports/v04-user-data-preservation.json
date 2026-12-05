@@ -1,0 +1,68 @@
+{
+  "original_database": "C:\\Users\\esheep_coder\\AppData\\Local\\HoyoAudioStudio\\library.sqlite3",
+  "original_written": false,
+  "original_rows_preserved": {
+    "bgm_tracks": {
+      "original_rows": 163,
+      "all_original_rows_unchanged": true,
+      "isolated_total_rows": 327
+    },
+    "media_assets": {
+      "original_rows": 12690,
+      "all_original_rows_unchanged": true,
+      "isolated_total_rows": 25380
+    },
+    "media_versions": {
+      "original_rows": 12696,
+      "all_original_rows_unchanged": true,
+      "isolated_total_rows": 25392
+    },
+    "media_sources": {
+      "original_rows": 13712,
+      "all_original_rows_unchanged": true,
+      "isolated_total_rows": 27424
+    },
+    "banks": {
+      "original_rows": 4105,
+      "all_original_rows_unchanged": true,
+      "isolated_total_rows": 8210
+    },
+    "event_mapping": {
+      "original_rows": 10297,
+      "all_original_rows_unchanged": true,
+      "isolated_total_rows": 20594
+    },
+    "audio_files": {
+      "original_rows": 12859,
+      "all_original_rows_unchanged": true,
+      "isolated_total_rows": 25719
+    },
+    "playlists": {
+      "original_rows": 0,
+      "all_original_rows_unchanged": true,
+      "isolated_total_rows": 0
+    },
+    "playlist_items": {
+      "original_rows": 0,
+      "all_original_rows_unchanged": true,
+      "isolated_total_rows": 0
+    },
+    "favorites": {
+      "original_rows": 0,
+      "all_original_rows_unchanged": true,
+      "isolated_total_rows": 0
+    },
+    "name_evidence": {
+      "original_rows": 163,
+      "all_original_rows_unchanged": true,
+      "isolated_total_rows": 491
+    },
+    "name_history": {
+      "original_rows": 0,
+      "all_original_rows_unchanged": true,
+      "isolated_total_rows": 0
+    }
+  },
+  "all_names_locks_favorites_playlists_preserved": true,
+  "isolated_integrity": "ok"
+}

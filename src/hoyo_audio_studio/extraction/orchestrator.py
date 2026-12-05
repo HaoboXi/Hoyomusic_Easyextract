@@ -16,6 +16,8 @@ from hoyo_audio_studio.infrastructure.process.runner import ProcessRunner,Proces
 from .analysis import parse_objects,map_events
 from .bank_validation import audit_bank
 from .checkpoint import CheckpointStore
+from .publication import Publication
+from hoyo_audio_studio.infrastructure.process.windows_paths import fs_path,task_files
 from .events import ExtractionEvent,STAGES
 from .storage import dump,load,csv_dump,fingerprint,verified_copy,guard_space
 
@@ -29,13 +31,13 @@ class ExtractionOrchestrator:
         self.cancel=cancel or Event();self.emit=emit;self.job_id=job_id;self.store=CheckpointStore(self.db,job_id);self.failed=[];self.skipped=0
         with self.db.connect() as con:
             job=dict(con.execute('SELECT * FROM extraction_jobs WHERE id=?',(job_id,)).fetchone())
-        self.plan=json.loads(job['plan']);self.root=Path(job['output_root']).resolve();self.root.mkdir(parents=True,exist_ok=True)
+        self.plan=json.loads(job['plan']);self.final_root=fs_path(job['output_root']).resolve();self.root=Path(self.plan.get('work_root',job['output_root'])).resolve();self.root.mkdir(parents=True,exist_ok=True)
         self.reserve=self.plan['reserve_bytes'];self.current_stage='PCK_EXTRACTION'
         self._status('执行中')
         try:
             self.tools.probe(self.root/'logs/tools',self.cancel)
             if any(r['status']!='ready' for r in self.tools.inventory.values()):raise RuntimeError('工具检测未通过，请查看配置')
-            for path in self.root.rglob('*.partial'):
+            for path in (p for p in task_files(self.root) if p.name.endswith('.partial')):
                 if path.is_file():path.unlink()
             dump(self.root/'job_manifest.json',self.plan);dump(self.root/'tool_versions.json',self.tools.inventory)
             package_rows=[];banks=[];media=[];validations=[]
@@ -90,9 +92,14 @@ class ExtractionOrchestrator:
             self.verify_sources()
             self.event('INTEGRITY_VALIDATION',len(decoded),len(decoded))
             self._status('导入中')
-            roots=[self.root]+([self.root/'bgm'] if bgm else [])
+            self.publish()
+            roots=[self.final_root]+([self.final_root/'bgm'] if bgm else [])
             # All library imports and task provenance are one transaction.
-            imported=self.import_batch(roots)
+            working_root=self.root
+            try:
+                self.root=self.final_root
+                imported=self.import_batch(roots)
+            finally:self.root=working_root
             self.event('DATABASE_IMPORT',len(imported),len(imported))
             naming={'status':'not_applicable','reason':'所选资源没有经过完整音乐结构筛选并解码的 BGM，未伪造曲目'}
             if bgm:
@@ -100,16 +107,21 @@ class ExtractionOrchestrator:
                 project_id=next(r['project_id'] for r in imported if r['kind']=='bgm')
                 naming=self.unit('BGM_NAMING_PREVIEW','preview',{'selection':fingerprint(bgm),'configs':{p:file_hash(p,self.cancel) for p in self.plan['scan']['config_files'] if Path(p).is_file()}},'naming-service',['preview-only'],lambda:self.naming_preview(project_id))
             self.event('BGM_NAMING_PREVIEW',1,1,'',f"BGM 播放版本 {len(bgm)}；仅生成预览，不自动应用")
-            result={'job_id':job_id,'output_root':str(self.root),'packages':len(package_rows),'banks':len(bank_unique),'media_sources':len(media),'media_versions':len(media_unique),'decoded':sum(r['decode_status']=='decoded' for r in decoded),'event_rows':len(events),'bgm':len(bgm),'naming':naming,'failed':self.failed,'skipped_checkpoints':self.skipped,'status':'部分完成' if self.failed else '已完成','imports':imported}
+            result={'job_id':job_id,'output_root':str(self.final_root),'work_root':str(self.root),'pipeline_version':'0.4.0','packages':len(package_rows),'banks':len(bank_unique),'media_sources':len(media),'media_versions':len(media_unique),'decoded':sum(r['decode_status']=='decoded' for r in decoded),'event_rows':len(events),'bgm':len(bgm),'naming':naming,'failed':self.failed,'skipped_checkpoints':self.skipped,'status':'部分完成' if self.failed else '已完成','imports':imported}
             self.write_reports(result,package_rows,banks,media_index,events,decoded,validations)
+            self.publish()
             self._status(result['status']);return result
         except Exception as exc:
             status='已取消' if isinstance(exc,Cancelled) else '失败'
+            self.failed.append({'stage':self.current_stage,'item':job_id,'status':'cancelled' if isinstance(exc,Cancelled) else 'failed','error':str(exc)})
             self._status(status,str(exc))
-            for path in self.root.rglob('*.partial'):
+            for path in (p for p in task_files(self.root) if p.name.endswith('.partial')):
                 if path.is_file():path.unlink()
-            self.write_reports({'job_id':job_id,'status':status,'error':str(exc),'failed':self.failed},[],[],[],[],[],[])
+            self.write_reports({'job_id':job_id,'status':status,'error':str(exc),'failed':self.failed},locals().get('package_rows',[]),locals().get('banks',[]),locals().get('media_index',[]),locals().get('events',[]),locals().get('decoded',[]),locals().get('validations',[]))
             raise
+
+    def publish(self):
+        return Publication(self.root,self.final_root,self.job_id,self.reserve,self.cancel,lambda d,t:self.event('OUTPUT_PUBLICATION',d,t)).commit()
 
     def _status(self,status,error=''):
         with self.db.connect() as con:con.execute('UPDATE extraction_jobs SET status=?,stage=?,error=?,owner_pid=?,updated_at=CURRENT_TIMESTAMP WHERE id=?',(status,self.current_stage,error,os.getpid(),self.job_id))
@@ -125,7 +137,8 @@ class ExtractionOrchestrator:
 
     def unit(self,stage,key,inputs,tool,parameters,function):
         checkpoint(self.cancel);guard_space(self.root,self.reserve)
-        signature=self.tools.signature(tool) if tool in self.tools.inventory else 'hoyo-extraction/0.3.0'
+        signature=self.tools.signature(tool) if tool in self.tools.inventory else 'hoyo-extraction/0.4.0'
+        parameters={'pipeline_version':'0.4.0','revision':'short-workspace-v2-full-sha','arguments':parameters}
         cached=self.store.get(stage,key,inputs,signature,parameters,self.cancel)
         if cached is not None:self.skipped+=1;return cached
         self.store.start(stage,key,inputs,signature,parameters)
@@ -146,10 +159,11 @@ class ExtractionOrchestrator:
         package=Path(p['package_path']);actual=file_hash(package,self.cancel)
         if actual!=p['package_hash']:raise ValueError('扫描后 PCK 输入发生变化，请重新扫描：'+str(package))
         folder=self.root/'packages'/p['package_id'];folder.mkdir(parents=True,exist_ok=True);manifest=folder/'manifest.json'
-        self.command('audscan',['scan',package,'--tracks','-o',manifest],f"{p['package_id']}-scan.log")
+        tool_package=self.workspace.tool_input(package) if hasattr(self,'workspace') else package
+        self.command('audscan',['scan',tool_package,'--tracks','-o',manifest],f"{p['package_id']}-scan.log")
         parsed=load(manifest);packs=[a for a in parsed.get('audio',[]) if a.get('format')=='pck']
         if len(packs)!=1 or packs[0]['offset']!=0:raise ValueError('audscan 未返回单个完整 PCK')
-        raw=folder/'raw';self.command('audscan',['extract',package,'-m',manifest,'-d',raw,'--split'],f"{p['package_id']}-extract.log")
+        raw=folder/'raw';self.command('audscan',['extract',tool_package,'-m',manifest,'-d',raw,'--split'],f"{p['package_id']}-extract.log")
         found=collections.defaultdict(list)
         for f in raw.rglob('*'):
             if f.is_file():found[f.name].append(f)
@@ -166,10 +180,10 @@ class ExtractionOrchestrator:
                 if t['extension']=='bnk':
                     bid,lid,version,objects,embedded=audit_bank(content)
                     if bid!=t['id']:raise ValueError('Bank ID 与 PCK 表不一致')
-                    target=self.root/'banks/unique'/f'{bid}__{sha[:16]}.bnk';self.copy_asset(extracted,target,self.cancel);paths.append(target)
+                    target=self.root/'banks/unique'/f'{bid}__{sha}.bnk';self.copy_asset(extracted,target,self.cancel);paths.append(target)
                     banks.append({'bank_id':bid,'language':language,'language_id':lid,'source_pck':package.name,'source_path':str(package),'path':str(target),'unique_path':str(target),'sha256':sha,'size':len(content),'version':version,'embedded':embedded})
                 elif t['extension']=='wem':
-                    target=self.root/'wem/unique'/f"{t['id']}__{sha[:16]}.wem";self.copy_asset(extracted,target,self.cancel);paths.append(target)
+                    target=self.root/'wem/unique'/f"{t['id']}__{sha}.wem";self.copy_asset(extracted,target,self.cancel);paths.append(target)
                     media.append({'media_id':t['id'],'language':language,'source_pck':package.name,'source_bank_id':'','storage':'streamed_or_external','path':str(extracted),'unique_path':str(target),'sha256':sha,'size':len(content)})
                 else:raise ValueError('PCK 内不支持的条目：'+t['extension'])
         return {'banks':banks,'media':media,'validation':validation},paths
@@ -177,14 +191,14 @@ class ExtractionOrchestrator:
     def extract_bank_media(self,b):
         content=Path(b['unique_path']).read_bytes();_,_,_,_,embedded=audit_bank(content)
         if not embedded:return [],[b['unique_path']]
-        folder=self.root/'wem/embedded'/f"{b['bank_id']}__{b['sha256'][:16]}"
+        folder=self.root/'wem/embedded'/f"{b['bank_id']}__{b['sha256']}"
         self.command('audscan',['extract',b['unique_path'],'-d',folder,'--split'],f"bank-{b['bank_id']}-{b['sha256'][:8]}.log")
         media=[];paths=[]
         for mid,offset,size in embedded:
             sha=__import__('hashlib').sha256(content[offset:offset+size]).hexdigest()
             hits=[p for p in folder.rglob(f'{mid}.wem') if p.stat().st_size==size and file_hash(p,self.cancel)==sha]
             if not hits:raise ValueError(f'DIDX/DATA 与工具输出不一致：{mid}')
-            target=self.root/'wem/unique'/f'{mid}__{sha[:16]}.wem';self.copy_asset(hits[0],target,self.cancel);paths.extend([hits[0],target])
+            target=self.root/'wem/unique'/f'{mid}__{sha}.wem';self.copy_asset(hits[0],target,self.cancel);paths.extend([hits[0],target])
             media.append({'media_id':mid,'language':b['language'],'source_pck':b['source_pck'],'source_bank_id':b['bank_id'],'storage':'bank_embedded','path':str(hits[0]),'unique_path':str(target),'sha256':sha,'size':size})
         return media,paths
 
@@ -274,7 +288,7 @@ class ExtractionOrchestrator:
         result=self.command('vgmstream',['-i','-I','-m',path],f'txtp-meta/{fingerprint(path.name)}.log')
         meta=json.loads(result.stdout);frames=meta.get('playSamples',meta['numberOfSamples']);duration=frames/meta['sampleRate']
         if duration<30:return {'file':path.name,'status':'excluded','reason':'短音乐片段；不作为完整 BGM'},[path]
-        folder=self.root/'bgm';folder.mkdir(exist_ok=True);target=folder/f'BGM_{fingerprint(path.name)[:16]}.wav';temp=target.with_suffix('.wav.partial')
+        folder=self.root/'bgm';folder.mkdir(exist_ok=True);target=folder/f'BGM_{fingerprint(path.name)}.wav';temp=target.with_suffix('.wav.partial')
         guard_space(self.root,self.reserve,frames*meta.get('mixingInfo',{}).get('outputChannels',meta['channels'])*2+4096)
         try:
             self.command('vgmstream',['-i','-o',temp,path],f'txtp-decode/{target.stem}.log')
@@ -305,13 +319,9 @@ class ExtractionOrchestrator:
 
     def import_batch(self,roots):
         from contextlib import contextmanager
-        service=ImportService(self.db)
         with self.db.connect() as con:
             con.execute('BEGIN IMMEDIATE')
-            # Keep raw HIRC objects and TXTP provenance queryable in SQLite.
-            # IF NOT EXISTS also supports resumable development-era Schema 3 jobs.
-            con.execute('CREATE TABLE IF NOT EXISTS extraction_objects(job_id TEXT REFERENCES extraction_jobs(id),bank_id TEXT,object_id TEXT,object_type TEXT,data TEXT,PRIMARY KEY(job_id,bank_id,object_id,object_type))')
-            con.execute('CREATE TABLE IF NOT EXISTS extraction_txtp(job_id TEXT REFERENCES extraction_jobs(id),path TEXT,sha256 TEXT,status TEXT,PRIMARY KEY(job_id,path))')
+            # Schema 3 owns these tables; all evidence is imported atomically.
             objects=load(self.root/'metadata/wwise_objects.json',[])
             con.executemany('INSERT OR REPLACE INTO extraction_objects VALUES(?,?,?,?,?)',[(self.job_id,str(o['bank_id']),str(o['id']),o['type'],json.dumps(o,ensure_ascii=False)) for o in objects])
             rendered={r['file'] for r in __import__('csv').DictReader((self.root/'reports/bgm_only/selection.csv').open(encoding='utf-8-sig'))} if (self.root/'reports/bgm_only/selection.csv').exists() else set()

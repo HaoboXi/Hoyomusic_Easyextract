@@ -52,7 +52,7 @@ class ExtractionPage(QWidget):
         self.log=TextEdit();self.log.setReadOnly(True);self.log.document().setMaximumBlockCount(1000);layout.addWidget(self.log,1)
         history_row=QHBoxLayout()
         self.history=ComboBox();self.history.setMinimumWidth(220);self.history.currentIndexChanged.connect(self.show_history);history_row.addWidget(self.history,1)
-        for text,callback in [('取消当前任务',self.cancel),('恢复所选任务',self.resume),('刷新历史',self.refresh),('打开输出',self.open_output),('查看完整报告',self.open_report)]:
+        for text,callback in [('全局任务状态',self.show_global_status),('取消当前任务',self.cancel),('恢复所选任务',self.resume),('刷新历史',self.refresh),('打开输出',self.open_output),('查看完整报告',self.open_report)]:
             button=PushButton(text);button.clicked.connect(lambda checked=False,cb=callback:safe_call(self,cb));history_row.addWidget(button)
         layout.addLayout(history_row)
         self.game.textChanged.connect(self.invalidate_scan);self.output.textChanged.connect(self.invalidate);self.scope.currentIndexChanged.connect(self.invalidate);self.reserve.valueChanged.connect(self.invalidate)
@@ -121,6 +121,8 @@ class ExtractionPage(QWidget):
 
     def execute(self):
         if self.window().active_job:raise RuntimeError("请等待当前后台任务完成或取消")
+        if self.engine.global_status()['active']:
+            self.show_global_status();return
         if not self.plan:raise ValueError('请重新生成并审阅计划')
         if not confirmed(self,'确认提取计划',self.plan_text(self.plan)+'\n\n开始后写入独立任务目录，原游戏资源只读。'):return
         self.start_registered(self.engine.register(self.plan,confirmed=True))
@@ -147,6 +149,8 @@ class ExtractionPage(QWidget):
 
     def resume(self):
         if self.window().active_job:raise RuntimeError("请等待当前后台任务完成或取消")
+        if self.engine.global_status()['active']:
+            self.show_global_status();return
         job_id=self.history.currentData()
         if job_id and confirmed(self,'恢复任务','将验证输入、工具参数和每个已完成产物哈希；不因文件存在就跳过。'):self.start_registered(job_id,True)
 
@@ -154,6 +158,15 @@ class ExtractionPage(QWidget):
         job=self.engine.get_job_status(self.history.currentData()) if self.history.currentData() else None
         if job:
             self.details.setPlainText(f"任务：{job['id']}\n状态：{job['status']}\n阶段：{job['stage']}\n输出：{job['output_root']}\n错误：{job['error']}")
+
+    def show_global_status(self):
+        status=self.engine.global_status()
+        text=('检测到另一个 Hoyo Audio Studio 实例正在执行音频提取。' if status['active'] else '当前没有实例占用提取锁。')
+        text+='\n\n'+'\n'.join(f'{key}: {status.get(key,"未知")}' for key in ('job_id','pid','game_root','started_at','stage'))
+        self.details.setPlainText(text)
+        dialog=MessageBox('全局提取任务',text,self.window())
+        dialog.yesButton.setText('查看 / 刷新状态');dialog.cancelButton.setText('关闭')
+        if dialog.exec():self.details.setPlainText(json.dumps(self.engine.global_status(),ensure_ascii=False,indent=2))
 
     def open_output(self):
         job=self.engine.get_job_status(self.history.currentData()) if self.history.currentData() else None

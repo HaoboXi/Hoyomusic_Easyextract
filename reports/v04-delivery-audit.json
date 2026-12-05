@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "version": "0.4.0",
+  "executable_sha256": "93ccbf4a231c382fd7e7cce04135e5f370cbcd17285cf3e5d14d1cc2900b4090",
+  "automatic_tests": 63,
+  "packaged_acceptance": "passed",
+  "full_extraction_status": "已完成",
+  "full_job_id": "92568578493c4f23ad4153822c5d9c4e",
+  "global_lock_active": false,
+  "protected_original_tables": 12,
+  "required_deliverables": [
+    "docs/v0.4_preflight_test_report.md",
+    "docs/v0.4_development_report.md",
+    "docs/v0.4_full_extraction_report.md",
+    "docs/v0.4_known_issues.md",
+    "reports/package_inventory.csv",
+    "reports/bank_inventory.csv",
+    "reports/media_inventory.csv",
+    "reports/event_mapping.csv",
+    "reports/audio_inventory.csv",
+    "reports/failed_files.csv",
+    "reports/resource_diff.csv",
+    "reports/naming_candidates.csv",
+    "reports/integrity_report.json",
+    "reports/tool_versions.json",
+    "reports/full_extraction_summary.json"
+  ],
+  "historical_attempt_errors": 1,
+  "final_failed_items": 0
+}

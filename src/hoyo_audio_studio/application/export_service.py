@@ -10,7 +10,8 @@ from hoyo_audio_studio.application.import_service import checkpoint
 
 def file_hash(path, cancel=None):
     digest = hashlib.sha256()
-    with Path(path).open("rb") as stream:
+    from hoyo_audio_studio.infrastructure.process.windows_paths import fs_path
+    with fs_path(path).open("rb") as stream:
         while chunk := stream.read(1024 * 1024):
             checkpoint(cancel)
             digest.update(chunk)

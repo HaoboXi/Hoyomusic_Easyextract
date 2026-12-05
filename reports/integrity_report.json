@@ -1,4 +1,6 @@
 {
+  "version": "0.4.0",
+  "full_extraction_status": "已完成",
   "source_safety": {
     "before_count": 876,
     "after_count": 876,
@@ -6,10 +8,94 @@
     "all_unchanged": true,
     "files": [
       {
+        "path": "E:\\Program Files\\Nexus Anima\\games\\NexusAnima Game\\NexusAnima_Data\\PersistentAssets\\Audio\\Pck\\Chinese(ZH)_8aa9d576906ca32e.pck",
+        "sha256": "85c527a2c076c1f2e4708e873ebae417b382f5ea7b2be351831e0b9fe945e65f",
+        "size": 4173748,
+        "mtime_ns": 1795569154678835400,
+        "unchanged": true
+      },
+      {
+        "path": "E:\\Program Files\\Nexus Anima\\games\\NexusAnima Game\\NexusAnima_Data\\PersistentAssets\\Audio\\Pck\\Chinese(ZH)_ES_2affd18f677c4893.pck",
+        "sha256": "580c8c2d06a3a8296dd449f38d160b9f6c999406a82081fdb0d9fbca0fcda9ba",
+        "size": 369746989,
+        "mtime_ns": 1795569272061603800,
+        "unchanged": true
+      },
+      {
+        "path": "E:\\Program Files\\Nexus Anima\\games\\NexusAnima Game\\NexusAnima_Data\\PersistentAssets\\Audio\\Pck\\Chinese(ZH)_ES_MinimumPlayable_a34273c16c7cf85f.pck",
+        "sha256": "131b1210e82f58b327404662119dfe37adfcb86dbb61d14d9f7e452fdb134cc2",
+        "size": 19837962,
+        "mtime_ns": 1795569188092163100,
+        "unchanged": true
+      },
+      {
+        "path": "E:\\Program Files\\Nexus Anima\\games\\NexusAnima Game\\NexusAnima_Data\\PersistentAssets\\Audio\\Pck\\Chinese(ZH)_MinimumPlayable_f056553098b72f53.pck",
+        "sha256": "d4b78094ac0d0c33db8cd2e49b63f153b0ffa585a582b68d9d47f31d5915caf8",
+        "size": 9321858,
+        "mtime_ns": 1795569190298449200,
+        "unchanged": true
+      },
+      {
+        "path": "E:\\Program Files\\Nexus Anima\\games\\NexusAnima Game\\NexusAnima_Data\\PersistentAssets\\Audio\\Pck\\Chinese(ZH)_MinimumPlayable_Stream_50a9f634fe82d415.pck",
+        "sha256": "c732501cc91d8fba489dac56ed07294a7ed8e3fd4cf39eef12b93c820463b71e",
+        "size": 1082525,
+        "mtime_ns": 1795569188242062300,
+        "unchanged": true
+      },
+      {
+        "path": "E:\\Program Files\\Nexus Anima\\games\\NexusAnima Game\\NexusAnima_Data\\PersistentAssets\\Audio\\Pck\\MinimumPlayable_24a82eadb3df207a.pck",
+        "sha256": "74a8354ffddbcaca7e4f399916ec4aed5039ac20c91a82ba741ec4c72ad1a80d",
+        "size": 79439164,
+        "mtime_ns": 1795569212417710800,
+        "unchanged": true
+      },
+      {
+        "path": "E:\\Program Files\\Nexus Anima\\games\\NexusAnima Game\\NexusAnima_Data\\PersistentAssets\\Audio\\Pck\\MinimumPlayable_Stream_6f80097d51e0fcfd.pck",
+        "sha256": "6875724b80e05e6cba230a55bed9c0bc7a274a11ab0fe2d58027f976727f79a8",
+        "size": 231288288,
+        "mtime_ns": 1795569298313218400,
+        "unchanged": true
+      },
+      {
+        "path": "E:\\Program Files\\Nexus Anima\\games\\NexusAnima Game\\NexusAnima_Data\\PersistentAssets\\Audio\\Pck\\SoundBank_Misc_901b71731187b0f6.pck",
+        "sha256": "228d57dfe7cc85d812f7cf1d281fcf5b82a1d575393e89fc1718864be24e204b",
+        "size": 59851880,
+        "mtime_ns": 1795569291499307100,
+        "unchanged": true
+      },
+      {
+        "path": "E:\\Program Files\\Nexus Anima\\games\\NexusAnima Game\\NexusAnima_Data\\PersistentAssets\\Audio\\Pck\\Stream_7a18e0e65685e428.pck",
+        "sha256": "f23165ffc3dd6fd2321f12ef93303fab0afc8e2754f82a143f38cb2ea55799a7",
+        "size": 2232063,
+        "mtime_ns": 1795569292247444400,
+        "unchanged": true
+      },
+      {
+        "path": "E:\\Program Files\\Nexus Anima\\games\\NexusAnima Game\\NexusAnima_Data\\PersistentAssets\\Audio\\Pck\\Stream_AMB_fba8a2ed548ff4af.pck",
+        "sha256": "e936c24c4085ad12a3191abf8b4768bec06d76216f9361ee7ac8de3068e4db66",
+        "size": 9728464,
+        "mtime_ns": 1795569295449340500,
+        "unchanged": true
+      },
+      {
         "path": "E:\\Program Files\\Nexus Anima\\games\\NexusAnima Game\\NexusAnima_Data\\PersistentAssets\\Audio\\Pck\\Stream_BGM_MenuObject_c86a13617edb28c3.pck",
         "sha256": "2cfa13ea77fb33d2cbf1df3555849bdae11bf9eb223192a0ed9fd5e6f4bb69ca",
         "size": 148542,
         "mtime_ns": 1795569295525020500,
+        "unchanged": true
+      },
+      {
+        "path": "E:\\Program Files\\Nexus Anima\\games\\NexusAnima Game\\NexusAnima_Data\\PersistentAssets\\Audio\\Pck\\Stream_OBJ_fedce23e8161dd6b.pck",
+        "sha256": "7a75e468422ef759949671d88d70a0f38f45f50837998dfa9099ebe8652f8ec6",
+        "size": 2027256,
+        "mtime_ns": 1795569297299331700,
+        "unchanged": true
+      },
+      {
+        "path": "E:\\Program Files\\Nexus Anima\\games\\NexusAnima Game\\NexusAnima_Data\\PersistentAssets\\Audio\\Pck\\Stream_System_Misc_546ad3e057af2d5a.pck",
+        "sha256": "0ad1b9d62b38fbdfcd1eec8f10baff419ac7cd7023d032c7e1edef654728b5a7",
+        "size": 2905074,
+        "mtime_ns": 1795569298635472800,
         "unchanged": true
       },
       {
@@ -45,98 +131,12 @@
       }
     ]
   },
-  "reference_wav_comparison": [
-    {
-      "media_id": "44461619",
-      "payload_sha256": "3146bd78ba81e69ac549c40e9c81cde9d89f04aa729b86a0510adb4b955cd5f3",
-      "wav_hash_matches": true
-    },
-    {
-      "media_id": "103170343",
-      "payload_sha256": "5944c506aadfa4671f2687dd96beaeca56bd341f8cebcc848c7f1959ddd55720",
-      "wav_hash_matches": true
-    },
-    {
-      "media_id": "155923489",
-      "payload_sha256": "779090ea3caf03761b6745e574eba126c352d4dfbbf2cee23f788874af39472e",
-      "wav_hash_matches": true
-    },
-    {
-      "media_id": "316878543",
-      "payload_sha256": "43cabff721025e9da8676b897351016c2f6e8d51f9d29deda096723e57b9789f",
-      "wav_hash_matches": true
-    },
-    {
-      "media_id": "334114146",
-      "payload_sha256": "30eae638eb64c17e0184ce4ab461416ff09da5719fecfbbaebd66c4a64787787",
-      "wav_hash_matches": true
-    },
-    {
-      "media_id": "364645995",
-      "payload_sha256": "feb8c89767d3c4ad69c04b8970179b40f73f24d2d4cc4fcfe7b0cceadeba8f9f",
-      "wav_hash_matches": true
-    },
-    {
-      "media_id": "399559093",
-      "payload_sha256": "7e57d532db0108f08e4652e007aaf0ec3289a2fa5901f6fab2697780ec2115b8",
-      "wav_hash_matches": true
-    },
-    {
-      "media_id": "406551854",
-      "payload_sha256": "f7b057e7e759c928b1cd7d84e2087b1d959847714b1ddef6e75b07f650745954",
-      "wav_hash_matches": true
-    },
-    {
-      "media_id": "435448021",
-      "payload_sha256": "16b01852879cdeea521caa3c8c8f17323912a3ac423eefaa4cc85a49dbf3ee62",
-      "wav_hash_matches": true
-    },
-    {
-      "media_id": "439797279",
-      "payload_sha256": "0434d09db15e3fc279bc97ee8c24bf29a2330191c4bb1fa7f0aa577bead78d61",
-      "wav_hash_matches": true
-    },
-    {
-      "media_id": "443109688",
-      "payload_sha256": "223983e6681ddc159d0e7bbbc160e0cdd40f5be8fa1071655a11d9bddf12993c",
-      "wav_hash_matches": true
-    },
-    {
-      "media_id": "459082460",
-      "payload_sha256": "9e391e7d13b2020be91c48a89a793727ee1f76ef02ddca48ee5692540475167f",
-      "wav_hash_matches": true
-    },
-    {
-      "media_id": "548007006",
-      "payload_sha256": "19034cc7f57d6f3af902d8661b8312e0bbe2259a1245847d4dd314603a603a32",
-      "wav_hash_matches": true
-    },
-    {
-      "media_id": "614443287",
-      "payload_sha256": "26f796e698781ef9d2987a368373650f37897c41daf6f5812e9ca4367e02ef6c",
-      "wav_hash_matches": true
-    },
-    {
-      "media_id": "636836137",
-      "payload_sha256": "bb0f30ff8c8c564688ed999af676fa94ecb247c3f8220eb3d4fb3af7e226f87e",
-      "wav_hash_matches": true
-    },
-    {
-      "media_id": "859416032",
-      "payload_sha256": "92d0aac93cedbcd8f95fc6ea5124e8751dc983042aff78c3cdf7601a2f061a6e",
-      "wav_hash_matches": true
-    },
-    {
-      "media_id": "1017985296",
-      "payload_sha256": "9a26f24d3580b225bd17bc3a5e510a85e371fbd3ef78439220214378a9e6cbd2",
-      "wav_hash_matches": true
-    },
-    {
-      "media_id": "1044419920",
-      "payload_sha256": "d047332c139cfbf287f42462bc5175a8eb1228951008f07ee31852fe0a34ea56",
-      "wav_hash_matches": true
-    }
-  ],
-  "all_reference_hashes_match": true,
-  "sqlite_integrity_check": "ok"
+  "wav_reference": {
+    "matched": 12696,
+    "mismatched": 0,
+    "no_reference": 0
+  },
+  "sqlite_integrity_check": "ok",
+  "all_decoded_wavs_structurally_verified_before_import": true,
+  "all_imported_resources_fully_verified": true
 }

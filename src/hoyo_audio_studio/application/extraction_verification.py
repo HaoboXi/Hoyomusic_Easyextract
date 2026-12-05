@@ -10,7 +10,7 @@ from hoyo_audio_studio.extraction.storage import dump
 def run_extraction_validation(window,spec):
     page=window.extraction;engine=page.engine
     engine.registry=ToolRegistry(window.db,overrides=spec['tools'])
-    report={'version':'0.3.0','status':'running','started_at':time.time(),'executable':sys.executable,'path':os.environ.get('PATH','')}
+    report={'version':'0.4.0','status':'running','started_at':time.time(),'executable':sys.executable,'path':os.environ.get('PATH','')}
     screenshot_dir=Path(spec['screenshot_dir']);screenshot_dir.mkdir(parents=True,exist_ok=True)
     report_path=Path(spec['report_path'])
     state={'cancelled':False,'resumed':False,'progress_captured':False}
@@ -37,6 +37,9 @@ def run_extraction_validation(window,spec):
         except Exception as exc:failure(exc)
     def event(e):
         page.on_event(e)
+        if spec.get('terminate_ready') and e.status!='日志' and e.stage_id=='WEM_DECODING':
+            dump(spec['terminate_ready'],{'job_id':state['job_id'],'pid':os.getpid(),'stage':e.stage_id})
+            return
         if e.status!='日志' and e.stage_id=='WEM_DECODING' and not state['cancelled']:
             shot('提取进度界面');state['cancelled']=True;engine.cancel(state['job_id'])
     page.signals.event.disconnect(page.on_event);page.signals.event.connect(event)
@@ -66,6 +69,13 @@ def run_extraction_validation(window,spec):
             state['finished']=True;report.update(status='passed',seconds=time.time()-report['started_at']);dump(report_path,report)
             window.validation_status=0;QTimer.singleShot(100,window.close)
         except Exception as exc:failure(exc)
-    window.run_job(work,result_callback=scanned)
+    if spec.get('resume_job_id'):
+        job_id=spec['resume_job_id'];job=engine.get_job_status(job_id)
+        report['recovered_status']=job['status']
+        report['cancel_status']='process_terminated'
+        state.update(job_id=job_id,cancelled=True,resumed=True)
+        engine_job(True)
+    else:
+        window.run_job(work,result_callback=scanned)
     QTimer.singleShot(100,poll_cancel)
     QTimer.singleShot(180000,lambda:failure('验收超时') if not state.get('finished') else None)

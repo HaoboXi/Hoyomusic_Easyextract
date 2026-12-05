@@ -12,12 +12,16 @@ from hoyo_audio_studio.infrastructure.database.database import Database
 
 
 def main():
-    parser = argparse.ArgumentParser(description='Hoyo Audio Studio V0.3.0')
+    parser = argparse.ArgumentParser(description='Hoyo Audio Studio V0.4.0')
     parser.add_argument('--import-path', help='启动后在后台导入现有工程或 BGM 目录')
     parser.add_argument('--smoke-ms', type=int, help='自动关闭时间，用于打包启动测试')
     parser.add_argument('--verification-spec',help='显式运行带外部资源清单的集成验证（JSON）')
     parser.add_argument('--extraction-spec',help='显式提供小包验收 JSON，含工具、游戏和输出路径')
+    parser.add_argument('--lock-spec',help='显式提供独立版锁验收 JSON')
     args = parser.parse_args()
+    if args.lock_spec:
+        from .application.lock_verification import run_lock_verification
+        return run_lock_verification(args.lock_spec)
     paths = AppPaths.default()
     paths.ensure()
     # Native codecs write through C stderr, including in a detached Windows GUI.

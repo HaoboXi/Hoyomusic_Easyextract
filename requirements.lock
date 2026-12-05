@@ -1,5 +1,5 @@
 # Python 3.12.11 / Windows x64; generated with uv pip freeze
-# V0.3.0; extraction tools are provisioned separately.
+# V0.4.0; OS locking and junction support use the standard library.
 colorama==0.4.6
 darkdetect==0.8.0
 iniconfig==2.3.1

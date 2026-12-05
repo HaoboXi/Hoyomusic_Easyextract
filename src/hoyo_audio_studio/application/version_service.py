@@ -12,7 +12,8 @@ class VersionService:
         self.db = database
 
     def detect(self, game_root, cancel=None):
-        root = Path(game_root).resolve()
+        from hoyo_audio_studio.infrastructure.process.windows_paths import fs_path
+        root = fs_path(game_root).resolve()
         data = data_root(root)
         install = data.parent
         evidence = {'game_version': '未知', 'resource_version': '未知', 'build_version': '未知', 'manifest_hashes': {}, 'sources': []}

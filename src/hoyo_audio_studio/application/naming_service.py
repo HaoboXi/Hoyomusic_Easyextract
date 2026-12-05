@@ -25,7 +25,8 @@ def fingerprint(value):
 
 
 def data_root(game_root):
-    root = Path(game_root).resolve()
+    from hoyo_audio_studio.infrastructure.process.windows_paths import fs_path
+    root = fs_path(game_root).resolve()
     if (root / 'StreamingAssets/Bin').is_dir() or (root / 'PersistentAssets/Bin').is_dir():
         return root
     roots = [p for p in root.glob('*_Data') if p.is_dir()]

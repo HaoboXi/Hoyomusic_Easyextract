@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "different_installs": [
+    "E:\\HOYOmusic_extractor\\dist\\v0.4.0\\run.dist\\HoyoAudioStudio.exe",
+    "E:\\HOYOmusic_extractor\\artifacts\\v04-second-install\\93ccbf4a231c\\HoyoAudioStudio.exe"
+  ],
+  "competition": {
+    "status": "BUSY",
+    "owner": {
+      "pid": 57952,
+      "job_id": "packaged-1",
+      "game_root": "lock acceptance",
+      "started_at": "2026-12-04T10:08:02.203916+00:00",
+      "application_version": "0.4.0",
+      "stage": "PREFLIGHT",
+      "status": "RUNNING"
+    },
+    "pid": 47512
+  },
+  "normal_release": true,
+  "forced_termination_release": true,
+  "stale_metadata_reacquired": true
+}

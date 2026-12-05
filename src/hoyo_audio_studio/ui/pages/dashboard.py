@@ -51,7 +51,7 @@ class DashboardPage(QWidget):
         self.recent.setWordWrap(True)
         layout.addWidget(self.recent)
         layout.addStretch()
-        layout.addWidget(CaptionLabel('V0.3.0 · 智能音乐识别与资源管理 · 不修改源音频'))
+        layout.addWidget(CaptionLabel('V0.4.0 · 智能音乐识别与资源管理 · 不修改源音频'))
 
     def refresh(self):
         stats = self.library.stats()

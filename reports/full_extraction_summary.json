@@ -1,0 +1,381 @@
+{
+  "version": "0.4.0",
+  "status": "已完成",
+  "full_extraction_executed": true,
+  "issues": [],
+  "installed_packages": 15,
+  "manifest_missing": [
+    {
+      "name": "English(US)_MinimumPlayable_Stream_70ae54b80161107b.pck",
+      "manifest_id": "1095ffbaef32420991034fa4b91d3f7843ed071c100c470606db21c1646ff1af",
+      "manifest_path": "E:\\Program Files\\Nexus Anima\\games\\NexusAnima Game\\NexusAnima_Data\\StreamingAssets\\Audio\\Pck\\AudioManifest.json",
+      "offset": 1020,
+      "field_path": "/2/2/1/1/1",
+      "language": "English(US)",
+      "declared_size": 1070864,
+      "content_hash64": "8119520327469437051",
+      "type": "pck",
+      "availability_status": "missing"
+    },
+    {
+      "name": "English(US)_MinimumPlayable_71e227d46ad123b9.pck",
+      "manifest_id": "1095ffbaef32420991034fa4b91d3f7843ed071c100c470606db21c1646ff1af",
+      "manifest_path": "E:\\Program Files\\Nexus Anima\\games\\NexusAnima Game\\NexusAnima_Data\\StreamingAssets\\Audio\\Pck\\AudioManifest.json",
+      "offset": 1098,
+      "field_path": "/2/2/1/1/1",
+      "language": "English(US)",
+      "declared_size": 12201923,
+      "content_hash64": "8206165264301106105",
+      "type": "pck",
+      "availability_status": "missing"
+    },
+    {
+      "name": "English(US)_a921252587b65db6.pck",
+      "manifest_id": "1095ffbaef32420991034fa4b91d3f7843ed071c100c470606db21c1646ff1af",
+      "manifest_path": "E:\\Program Files\\Nexus Anima\\games\\NexusAnima Game\\NexusAnima_Data\\StreamingAssets\\Audio\\Pck\\AudioManifest.json",
+      "offset": 1170,
+      "field_path": "/2/2/1/1/1",
+      "language": "English(US)",
+      "declared_size": 5706681,
+      "content_hash64": "12187062909762166198",
+      "type": "pck",
+      "availability_status": "missing"
+    },
+    {
+      "name": "English(US)_ES_MinimumPlayable_1ba53244a13883a9.pck",
+      "manifest_id": "1095ffbaef32420991034fa4b91d3f7843ed071c100c470606db21c1646ff1af",
+      "manifest_path": "E:\\Program Files\\Nexus Anima\\games\\NexusAnima Game\\NexusAnima_Data\\StreamingAssets\\Audio\\Pck\\AudioManifest.json",
+      "offset": 1226,
+      "field_path": "/2/2/1/1/1",
+      "language": "English(US)",
+      "declared_size": 24243088,
+      "content_hash64": "1992053680525312937",
+      "type": "pck",
+      "availability_status": "missing"
+    },
+    {
+      "name": "English(US)_ES_be7717b546c829f0.pck",
+      "manifest_id": "1095ffbaef32420991034fa4b91d3f7843ed071c100c470606db21c1646ff1af",
+      "manifest_path": "E:\\Program Files\\Nexus Anima\\games\\NexusAnima Game\\NexusAnima_Data\\StreamingAssets\\Audio\\Pck\\AudioManifest.json",
+      "offset": 1301,
+      "field_path": "/2/2/1/1/1",
+      "language": "English(US)",
+      "declared_size": 457694225,
+      "content_hash64": "13724464456778918384",
+      "type": "pck",
+      "availability_status": "missing"
+    },
+    {
+      "name": "Japanese(JA)_MinimumPlayable_Stream_8781e4e4747f6653.pck",
+      "manifest_id": "1095ffbaef32420991034fa4b91d3f7843ed071c100c470606db21c1646ff1af",
+      "manifest_path": "E:\\Program Files\\Nexus Anima\\games\\NexusAnima Game\\NexusAnima_Data\\StreamingAssets\\Audio\\Pck\\AudioManifest.json",
+      "offset": 1381,
+      "field_path": "/2/2/1/1/1",
+      "language": "Japanese(JA)",
+      "declared_size": 1079104,
+      "content_hash64": "9764337136974128723",
+      "type": "pck",
+      "availability_status": "missing"
+    },
+    {
+      "name": "Japanese(JA)_MinimumPlayable_4f8dc4c1e258e7de.pck",
+      "manifest_id": "1095ffbaef32420991034fa4b91d3f7843ed071c100c470606db21c1646ff1af",
+      "manifest_path": "E:\\Program Files\\Nexus Anima\\games\\NexusAnima Game\\NexusAnima_Data\\StreamingAssets\\Audio\\Pck\\AudioManifest.json",
+      "offset": 1461,
+      "field_path": "/2/2/1/1/1",
+      "language": "Japanese(JA)",
+      "declared_size": 12131691,
+      "content_hash64": "5732454237717719006",
+      "type": "pck",
+      "availability_status": "missing"
+    },
+    {
+      "name": "Japanese(JA)_0da524c3b50a71f9.pck",
+      "manifest_id": "1095ffbaef32420991034fa4b91d3f7843ed071c100c470606db21c1646ff1af",
+      "manifest_path": "E:\\Program Files\\Nexus Anima\\games\\NexusAnima Game\\NexusAnima_Data\\StreamingAssets\\Audio\\Pck\\AudioManifest.json",
+      "offset": 1534,
+      "field_path": "/2/2/1/1/1",
+      "language": "Japanese(JA)",
+      "declared_size": 5126734,
+      "content_hash64": "983232516624904697",
+      "type": "pck",
+      "availability_status": "missing"
+    },
+    {
+      "name": "Japanese(JA)_ES_MinimumPlayable_cec152b37383c727.pck",
+      "manifest_id": "1095ffbaef32420991034fa4b91d3f7843ed071c100c470606db21c1646ff1af",
+      "manifest_path": "E:\\Program Files\\Nexus Anima\\games\\NexusAnima Game\\NexusAnima_Data\\StreamingAssets\\Audio\\Pck\\AudioManifest.json",
+      "offset": 1590,
+      "field_path": "/2/2/1/1/1",
+      "language": "Japanese(JA)",
+      "declared_size": 26330806,
+      "content_hash64": "14898279973008951079",
+      "type": "pck",
+      "availability_status": "missing"
+    },
+    {
+      "name": "Japanese(JA)_ES_e25d1f349738d372.pck",
+      "manifest_id": "1095ffbaef32420991034fa4b91d3f7843ed071c100c470606db21c1646ff1af",
+      "manifest_path": "E:\\Program Files\\Nexus Anima\\games\\NexusAnima Game\\NexusAnima_Data\\StreamingAssets\\Audio\\Pck\\AudioManifest.json",
+      "offset": 1667,
+      "field_path": "/2/2/1/1/1",
+      "language": "Japanese(JA)",
+      "declared_size": 537233413,
+      "content_hash64": "16311227736141648754",
+      "type": "pck",
+      "availability_status": "missing"
+    },
+    {
+      "name": "Korean(KR)_MinimumPlayable_Stream_19bfa2d19408011a.pck",
+      "manifest_id": "1095ffbaef32420991034fa4b91d3f7843ed071c100c470606db21c1646ff1af",
+      "manifest_path": "E:\\Program Files\\Nexus Anima\\games\\NexusAnima Game\\NexusAnima_Data\\StreamingAssets\\Audio\\Pck\\AudioManifest.json",
+      "offset": 1746,
+      "field_path": "/2/2/1/1/1",
+      "language": "Korean(KR)",
+      "declared_size": 1077583,
+      "content_hash64": "1855380592515350810",
+      "type": "pck",
+      "availability_status": "missing"
+    },
+    {
+      "name": "Korean(KR)_MinimumPlayable_8b3e48af8432eb12.pck",
+      "manifest_id": "1095ffbaef32420991034fa4b91d3f7843ed071c100c470606db21c1646ff1af",
+      "manifest_path": "E:\\Program Files\\Nexus Anima\\games\\NexusAnima Game\\NexusAnima_Data\\StreamingAssets\\Audio\\Pck\\AudioManifest.json",
+      "offset": 1823,
+      "field_path": "/2/2/1/1/1",
+      "language": "Korean(KR)",
+      "declared_size": 13396844,
+      "content_hash64": "10033536938502449938",
+      "type": "pck",
+      "availability_status": "missing"
+    },
+    {
+      "name": "Korean(KR)_fa0c18349df76013.pck",
+      "manifest_id": "1095ffbaef32420991034fa4b91d3f7843ed071c100c470606db21c1646ff1af",
+      "manifest_path": "E:\\Program Files\\Nexus Anima\\games\\NexusAnima Game\\NexusAnima_Data\\StreamingAssets\\Audio\\Pck\\AudioManifest.json",
+      "offset": 1895,
+      "field_path": "/2/2/1/1/1",
+      "language": "Korean(KR)",
+      "declared_size": 5847275,
+      "content_hash64": "18017802823470112787",
+      "type": "pck",
+      "availability_status": "missing"
+    },
+    {
+      "name": "Korean(KR)_ES_MinimumPlayable_ebc94df8b0906605.pck",
+      "manifest_id": "1095ffbaef32420991034fa4b91d3f7843ed071c100c470606db21c1646ff1af",
+      "manifest_path": "E:\\Program Files\\Nexus Anima\\games\\NexusAnima Game\\NexusAnima_Data\\StreamingAssets\\Audio\\Pck\\AudioManifest.json",
+      "offset": 1950,
+      "field_path": "/2/2/1/1/1",
+      "language": "Korean(KR)",
+      "declared_size": 23224403,
+      "content_hash64": "16990196799741388293",
+      "type": "pck",
+      "availability_status": "missing"
+    },
+    {
+      "name": "Korean(KR)_ES_21b6154d9b962b7f.pck",
+      "manifest_id": "1095ffbaef32420991034fa4b91d3f7843ed071c100c470606db21c1646ff1af",
+      "manifest_path": "E:\\Program Files\\Nexus Anima\\games\\NexusAnima Game\\NexusAnima_Data\\StreamingAssets\\Audio\\Pck\\AudioManifest.json",
+      "offset": 2025,
+      "field_path": "/2/2/1/1/1",
+      "language": "Korean(KR)",
+      "declared_size": 477924883,
+      "content_hash64": "2429152472079936383",
+      "type": "pck",
+      "availability_status": "missing"
+    }
+  ],
+  "scope_allows_uninstalled_languages": true,
+  "plan_path": "E:\\HOYOmusic_extractor\\reports\\v04_full_extraction_plan.json",
+  "scan_seconds": 3.829986810684204,
+  "original_database_written": false,
+  "isolated_database": "E:\\HOYOmusic_extractor\\artifacts\\v04-full-user\\library.sqlite3",
+  "job_id": "92568578493c4f23ad4153822c5d9c4e",
+  "output_root": "E:\\HOYOmusic_extractor\\HoyoAudio_Extracts\\NexusAnima\\build-3189147\\92568578493c4f23ad4153822c5d9c4e",
+  "work_root": "C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\92568578493c",
+  "job_created_at": "2026-12-04 09:08:36",
+  "recoveries": [
+    {
+      "reason": "one metadata CLI exited before Windows job attachment; corrected executor and resumed verified checkpoints",
+      "recovered_status": "等待恢复",
+      "same_job_id": "92568578493c4f23ad4153822c5d9c4e",
+      "no_business_imports_before_recovery": true
+    }
+  ],
+  "result": {
+    "job_id": "92568578493c4f23ad4153822c5d9c4e",
+    "output_root": "E:\\HOYOmusic_extractor\\HoyoAudio_Extracts\\NexusAnima\\build-3189147\\92568578493c4f23ad4153822c5d9c4e",
+    "work_root": "C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\92568578493c",
+    "pipeline_version": "0.4.0",
+    "packages": 15,
+    "banks": 4105,
+    "media_sources": 13712,
+    "media_versions": 12696,
+    "decoded": 12696,
+    "event_rows": 10297,
+    "bgm": 164,
+    "naming": {
+      "status": "preview",
+      "session_id": 2,
+      "project_id": 4,
+      "counts": {
+        "完整匹配": 157,
+        "部分匹配": 6,
+        "未匹配": 1
+      },
+      "auto_applied": false
+    },
+    "failed": [],
+    "skipped_checkpoints": 16998,
+    "status": "已完成",
+    "imports": [
+      {
+        "project_id": 3,
+        "kind": "full"
+      },
+      {
+        "project_id": 4,
+        "kind": "bgm"
+      }
+    ]
+  },
+  "resume_seconds": 1091.3586778640747,
+  "historical_attempt_errors": [
+    {
+      "stage": "WEM_DECODING",
+      "item": "12156696540977562085__97ec70743da50db96c98ecde16f1c658332871b228c4eb9c39a7fa0fab887608",
+      "kind": "ProcessFailure",
+      "error": "无法隔离工具进程树：Windows error 5",
+      "time": "2026-12-04 09:35:44"
+    }
+  ],
+  "wwiser_generation": {
+    "created": 2640,
+    "duplicates_reported_by_tool": 830
+  },
+  "excluded_music_fragments": 18,
+  "unidentified_audio_rows": 0,
+  "comparison": {
+    "banks": {
+      "reference": 4105,
+      "new": 4105,
+      "added": 0,
+      "missing": 0,
+      "shared": 4105
+    },
+    "media_versions": {
+      "reference": 12696,
+      "new": 12696,
+      "added": 0,
+      "missing": 0,
+      "shared": 12696
+    },
+    "media_ids": {
+      "reference": 12690,
+      "new": 12690,
+      "added": 0,
+      "missing": 0,
+      "shared": 12690
+    },
+    "media_sources": {
+      "reference": 13712,
+      "new": 13712,
+      "added": 0,
+      "missing": 0,
+      "shared": 13712
+    },
+    "event_core_relations": {
+      "reference": 10297,
+      "new": 10297,
+      "added": 0,
+      "missing": 0,
+      "shared": 10297
+    },
+    "event_raw_rows": {
+      "reference": 10297,
+      "new": 10297
+    },
+    "event_attribute_differences": {
+      "plugin_id": 0,
+      "raw_source_id": 0,
+      "event_name": 0,
+      "music_segment_ids": 0,
+      "media_present": 0,
+      "eventlt_bank_ids": 10297
+    },
+    "bgm_file_hashes": {
+      "reference": 163,
+      "new": 163,
+      "added": 0,
+      "missing": 0,
+      "shared": 163
+    }
+  },
+  "reference_wav_comparison": {
+    "matched": 12696,
+    "mismatched": 0,
+    "no_reference": 0
+  },
+  "bgm_pcm": {
+    "reference_unique": 163,
+    "new_unique": 163,
+    "new_playback_versions": 164,
+    "repeated_pcm_groups": 1
+  },
+  "former_subset_txtp": {
+    "RENDERED": 162,
+    "EXCLUDED": 7
+  },
+  "eventlt": {
+    "reference_mapped_rows": 10297,
+    "new_mapped_rows": 0,
+    "status": "NOT_IMPLEMENTED"
+  },
+  "sqlite_integrity_check": "ok",
+  "object_types": {
+    "CAkActionBypassFX": 14,
+    "CAkActionMute": 52,
+    "CAkActionPause": 15,
+    "CAkActionPlay": 2580,
+    "CAkActionPlayEvent": 5,
+    "CAkActionResetPlaylist": 1,
+    "CAkActionResume": 16,
+    "CAkActionSeek": 1,
+    "CAkActionSetAkProp": 35,
+    "CAkActionSetGameParameter": 16,
+    "CAkActionSetState": 5,
+    "CAkActionStop": 552,
+    "CAkActorMixer": 6427,
+    "CAkAttenuation": 1255,
+    "CAkAudioDevice": 2,
+    "CAkAuxBus": 12,
+    "CAkBus": 147,
+    "CAkEnvelopeModulator": 14,
+    "CAkEvent": 2743,
+    "CAkFxCustom": 94,
+    "CAkFxShareSet": 39,
+    "CAkLFOModulator": 1,
+    "CAkLayerCntr": 31,
+    "CAkMusicRanSeqCntr": 159,
+    "CAkMusicSegment": 267,
+    "CAkMusicSwitchCntr": 23,
+    "CAkMusicTrack": 292,
+    "CAkRanSeqCntr": 1494,
+    "CAkSound": 5530,
+    "CAkSwitchCntr": 523
+  },
+  "txtp_states": {
+    "excluded": 2476,
+    "rendered": 164
+  },
+  "package_executable_sha256": "93ccbf4a231c382fd7e7cce04135e5f370cbcd17285cf3e5d14d1cc2900b4090",
+  "final_automatic_tests": 63,
+  "final_standalone_acceptance": "passed",
+  "final_published_files": 98723,
+  "final_published_bytes": 16844006990,
+  "new_project_ids": {
+    "full": 3,
+    "bgm": 4
+  }
+}

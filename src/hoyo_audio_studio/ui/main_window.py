@@ -25,7 +25,7 @@ class MainWindow(FluentWindow):
     def __init__(self, database, paths):
         super().__init__()
         self.db, self.paths = database, paths
-        self.setWindowTitle('Hoyo Audio Studio · Hoyo 音乐专属提取器 V0.3.0')
+        self.setWindowTitle('Hoyo Audio Studio · Hoyo 音乐专属提取器 V0.4.0')
         self.setMicaEffectEnabled(False)
         self.resize(1440, 940)
         self.setMinimumSize(1080, 740)

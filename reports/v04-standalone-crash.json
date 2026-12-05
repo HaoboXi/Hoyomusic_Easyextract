@@ -1,0 +1,1263 @@
+{
+  "version": "0.4.0",
+  "status": "passed",
+  "started_at": 1796378947.5172813,
+  "executable": "E:\\HOYOmusic_extractor\\dist\\v0.4.0\\run.dist\\python.exe",
+  "path": "E:\\HOYOmusic_extractor\\dist\\v0.4.0\\run.dist\\PySide6;E:\\HOYOmusic_extractor\\dist\\v0.4.0\\run.dist;C:\\Windows\\System32",
+  "recovered_status": "等待恢复",
+  "cancel_status": "process_terminated",
+  "result": {
+    "job_id": "f0d3763e5fb54172af7c3c433bfae128",
+    "output_root": "\\\\?\\E:\\HOYOmusic_extractor\\artifacts\\v04-long-output\\最终输出 音楽_ddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd\\deep_eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee\\results\\NexusAnima\\build-3189147\\f0d3763e5fb54172af7c3c433bfae128",
+    "work_root": "C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5",
+    "pipeline_version": "0.4.0",
+    "packages": 3,
+    "banks": 118,
+    "media_sources": 18,
+    "media_versions": 18,
+    "decoded": 18,
+    "event_rows": 600,
+    "bgm": 1,
+    "naming": {
+      "status": "preview",
+      "session_id": 1,
+      "project_id": 2,
+      "counts": {
+        "完整匹配": 1
+      },
+      "auto_applied": false
+    },
+    "failed": [
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0015.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\afe87648ac8c2cbd2afd192cd43373440b739e1b1543f98cd5a5a9bb4c0f1953.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0016.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\5acda04d58167154a78175d97f81510fb457985fedb1acec145c3002eb96b6a4.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0017.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\73ef73cca5b38a8d3786a7a8e55a243019956f187efb40bf09a9508ddb8741eb.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0018.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\5b0c0d64846382de9f91967f14d3781ad05121b9d55fbd677972602dec192255.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0019.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\58e34a1e7ef03e27012832ba7e59907e524db4c54fa53878b165fccae80c53ad.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0020.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\7031ecaccb95d65810b9b6c75672fbfa52d84e4edde9b55b816a410729ba2264.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0021.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\7a2f9b39af3efd3aa69c44cc98a78680b54d846676f36907eb2117997cb9a4be.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0022.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\22923ba1088e50f759e032213ec0e02a56b428aed77f6aa4e433617018ac4a46.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0023.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\b7c9c6a4c744dae923f172aa628ef394e794e2e11ae7c699e0f3e4da4fe179c8.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0024.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\10af195b3ae28f2a2f1dbae644ef34a4e7d387ffe03acd2f302d4aafd7423bde.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0025.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\2cd23ea01dc704fe5024e633327494451f9d92a8b9fe780f1d26c9787581043f.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0026.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\25f5082a0f678c2185d6e6037a9741360bc54b207107baba1d8e0bb192b1b5d2.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0027.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\c435b2762314e0ecc9e502acfb06e097ee1a780e128b867f7e8dd9e63c9174c4.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0028.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\f8d2b34315cbc432683a9d940d826380028abf19015319211358275884d5db74.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0029.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\d284a860a4133dee65062cea1cbd58469e35cf0a484deb9519813166a1616c7c.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0030.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\60d22fbd6aa03e87385177f710dde9147804252bad1fc3c61f986e8428faad90.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0031.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\e47c94880fd023deccfa9ebc65a07c3662d2bf6aac81b444a9c3af0ddb8e9888.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0032.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\79f1f4f2f2ccb98c70a5b04a0af54ec9d4434dd4c11e1ed16627ab64a78d207a.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0033.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\85de2f0bda330b0aba3704ffbe4f2540583f42218cfccf9cc9b68d5aa35a80a5.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0034.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\9b62a9628df73c89cbb9a25a4a821e0830440c21978f0154015900977cda1019.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0035.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\dd8c9e0201b1a3ea78eb55302fe6fbcbd855b22febaabd902fe592503c954443.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0036.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\3a6be2b54298832d455beb1b0cce0da2672ef31c42fb91a4064ac67344ff3eca.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0037.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\63dee57ff2d518219d1e673cd9ae38bcf5b4684c6f623395ded785b6103e77c0.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0038.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\e2983832de0d172e3526e910fc46d3b6f8233501813494bcb7ef3cf56eb289f4.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0039.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\6bdd96e8818b44e112f3ceba7482142253d7c237bc159e31212f10bb5ee3659d.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0040.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\4d6815cca07e4be6cee9090846c0b5d770aac3db611b4bb8b2b9e13e3ddbc269.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0041.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\0f863a1e5b3465aacf6960dd04db37a579cebc17774837f64b5746aabfe48f26.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0042.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\d582f7a77b13280c6c48d69a04440ec6ff9cdf5378cd7d24c37b43fc0d181f92.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0043.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\0549c1a92a4ee65e11497ea5b7e2d99f5afe4012c7e4afd597e269d565d3df25.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0044.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\1aa50c0798a834cba3c48f5bdcb2cf30e157dcc3de4830869ad9cf8cb168b481.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0045.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\c9134e1b8d948ac6bf1f06d50da23f820a40f1ac9da86f39fd2f02f44f80f05d.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0046.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\048832ded95b9bcfa7369590a9309f5d65f322c4502d53d64a5d5b9d8182c286.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0047.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\df96fd64de65b02e8be5cdf67cc08ca23136af0761ba5dfeb43d2362e3192909.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0048.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\c97648d86b006de6c70d818f39d2093f39a30bba59a038005e76d2526387302b.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0049.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\6c19111bba8b3692283cc73791804db8f9ab6a75b5d45c2774d2e7f2d5251ff0.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0050.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\29b469ac4c8ff21292f1f485d9c3bd5efa8ecc91d88b73620755a51035815efa.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0051.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\1006600ae5cf39d460abeb1fd99a3a30d11d5873d892121ff91262cdf16441d4.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0052.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\8f32bf19650882be5e30156039015fd09662ec3cc5de6d4430397dd19601c712.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0053.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\88ad2bbd055d1ed8e811f7a0156c263d714eb6e2a261abd9ad9312ad4aec46e2.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0054.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\e78f57706a6952ee5d1a39b8d4d233aa8fd4b3369cf78589b9633c4492f75501.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0055.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\8b38d73553f596192412db92738be102b1261134f32cb45917bd390c2395e82e.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0056.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\21c901a97f81606834aeca750958932495ef35ceace53ebaefb3761f7be5c707.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0057.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\f9d36f566e0e26809eba5d6e4b4b5e0cb0be0f9a4e20e459fd93dfe4f70db790.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0058.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\c567b927d693c6b8547427e4b5e4b79459c6bc09a79caa9cf0887d30469154e9.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0059.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\639ad9f4dd6cd8d252e1b71214100ee05f1246fcdc8bd892c8b6b2513cf4f6a7.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0060.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\771b1e2e62c1adfed3ddde8bc1d971ac78865cd9ce4cec12c27f69ea33d24afd.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0061.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\e910517998a6f950750335ea6f4a57af91a67f6c198fc7155c5c0b9cba4fd3bd.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0062.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\0c9aabe61e34583c00e7a823890bc7db60f6997f89866118a7f4e7315c64d1c1.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0063.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\b9e8fa01e79a7395719ed5db8ecb9129a12d5a7c09f25e5ea3aecfcccb0ca0e2.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0064.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\f526b2c9ff9e6be9112931a78ddc1b321b22b9bca28521644420bc16c6a5c959.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0065.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\775215933139197935e3464da7391368c2d6b8c2b7c549eac483c11d3c5d1a48.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0066.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\55bd1991256809fc1a44c71dd08d91d066ab02ea50f31cf8c094722bec39bddf.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0067.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\d9fc4906efa44e105a6524679c25c59b80fea81eb2e295aa4498a9812ea6c69d.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0068.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\644fce1777cd1ea1d9cb285ba80dd877b9c15ad58139f3fc3005d44f5bc1493b.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0069.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\9f58cba238bdf213ae73ec1a9998f582c820ccda1ebb0374091c4c12ead4aae7.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0070.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\ecf509b60f65100feefe947cdf11627cf8f3e3c513df32c15d23df47c999f781.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0071.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\6505491a9588d3a5946ac324f9292d1bfa0271703ecbc52e189919f4a489f469.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0072.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\8fa76e2e06e94a66af253f4cc456c15ee862cd1ee84120eeac452b7235b73571.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0073.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\1d3e9d80c3b944fe6c55ffc1ab41501f11f8b988b2042866f44f777b7a1c4bca.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0074.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\c74e736f5a6fa37dd95d30e2ff2ea70c1c89f4b5949fddd6e6e6a61d26079847.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0075.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\42d71cb993674d3189600d10eddf94d43959a4a331954b75f2156cb5b8d1c801.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0076.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\467286432884881a2319c772fda6fbb463c891ac385ecbd64e177beadcd28bed.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0077.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\cab84ed7fd9fd59506eccc23591aa17695dcf6377144f64d3cd7a3d7e2cab65e.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0078.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\92f075da37af293c24b5b883b29701a1b40ce1377018c07d24bd386a4d8c70d5.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0079.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\40c1bddb8e2759f11bcd823a8053349ba6ac1a734b85fb2dbff0bd8b7a5585bf.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0080.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\e6e4e4b0159af1883221ce0d82a5e22be0f21acb8b7e260e19c114c52b545f7d.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0081.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\30d49f7c353aa401a956e2344d6557fd1d206e7afc53cc6d4c1034e7477f70ea.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0082.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\4747ce4e42c1aa65534d22593eb6256aee1ee9533b5cae683e6420596f090298.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=228847~0083.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\8011f3e42d18d642e19f5cc8b405d62b9a7330760dc4fe3fb517d346e1c548b6.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=390099~0084.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\4b3790e02215b06cfbf1f09e6e346b82868d35fb0b5dae57d4617afefe3b7479.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=390099~0085.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\982b1873b0c009144284f88b3ce33f33da77a6e72687ffb06569196ba56215fc.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=390099~0087.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\668ed50fc230cee0eea79e02815fd78f4e0b08215a75986329116772c1740234.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=390099~0088.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\b50461b3802057833f660eb416667cb425a921a645aab1a450dc7d4814b252d9.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=390099~0089.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\a4ae570c195f57e99403ae46aae86ec02ae15df35897a30964b84edcb2c8bce3.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=390099~0090.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\f90a17b2a3d0018db942be204e8f0f4c5702947be16c17af3b88fc704f700cfb.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412261~0091.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\e645ca6c3ac883425bf97ef42fe8fbf1192476be46f44b87686aee2d6919e8db.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412261~0092.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\f8dc654f6dc5aa89eb18bbbdf8a767f29acf4fce5ae5a30b181deaaf82558d3d.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412261~0093.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\5dab567c7c1f8012f81b8fe56c25aeb86289f67c24c2da19b8b73d2f6912cd40.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412261~0094.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\edf1b319512dbc15163fe627d12e0480d910aa2c86b75d9e360d166299b02ba3.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412261~0095.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\74465bb436d28bc2ddfbfeacb646671c51d14a484e47697c6516fad6ecf015b6.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412261~0096.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\ef0c6c6fea9173fd2f786ba21c5b8c02ce8684cbacc1eaf74d1a3a1c98e4fa21.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412261~0097.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\14e02dd21974fd5f1bc3848f0f028a20d0de84654129d8bcd96a9d168143cda5.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412261~0098.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\8d2c752a50dca3db34743787e4ee7c324c095ef8cf16b3c07c15139c3bd53771.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412261~0099.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\2c1940166fc8085f4f078fdf577129f540eed309de7e2628d0ea7e1daab9ab25.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412261~0100.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\1da37e11f2754b2460188adb487ea709bcf64d13e06a33c8df6321c557cff1ce.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412261~0101.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\d2fbb8207594af3649b723258e2a7ef9428ce386294aec3a53dafb44861cb0ff.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412261~0102.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\bf0c6c93807c3a190e4f899c4fdd8f0259062b60653c02bbf4ff34f63fe068fd.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412261~0103.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\98108963e817b39d7983fd4a6993b98927956549a4a000604246bb35c1434107.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412261~0104.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\1352f1781d149c8dcbd83244800253ff782095a8be2a98a5c89ab3f1d2b0434d.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412261~0105.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\f84ec7b325ecde99e9191c5547b06e8d25508c3196e9b4eac3680e995c6acd37.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412261~0106.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\24d7602adc612c756338cf930e7cb0012f80e14c7471fe37a599f14a7b572c52.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412261~0107.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\fa41bc208ab6cc484fd76f1e38417d85c633c8e3c3aba38e34d4d5d995608afe.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412261~0108.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\4e79a3a4e195f993327b5a9d0a95f1c6e6216de766dfca9b915b2be5d6c342a1.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412261~0109.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\0d6682dfd997e928d280c85637b6ef265f7138f780e6c1a03b05e2cd2cc4bd47.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412261~0110.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\d80bcaeab1252ba35fe25046f233e28d8ad948b734d0a7ea6e0fd119f8bc9cc9.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412261~0111.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\c74eaf2440208ab1a5f51c56d2f11c8e2b9fecb8cd72f7b97cc360af50a38e3d.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412261~0112.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\5fe461113bd91584481856158a654ee52fdd982cae92845c34c600c65e86913b.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412261~0113.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\dde9565926bec4da00ac8a204d10b64772b7be3eb84085314f503031c6d5a25e.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412261~0114.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\e0edb41471245a056b2ed5f3b2814a3732b8bd202ee30f548a39cfcbbc47c791.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412261~0115.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\28949e5e67f2187d2e4255ff52700f3eb2a7936f48c3dc05c232906d6b92fcd2.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412261~0116.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\dbf0c366ca1eb3e57937e1057160d4c0c4d582beb90cdb4dbbc45c1c07273f2a.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412261~0117.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\1324e008db5f51cb2600672a1bdbd80e11151803864a0c784c9a06db3f83e75a.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412261~0118.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\cffd9b687e66b1e9463c12be913ade5ebbc377a97c697d9adc0b674dfa3bbcae.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412261~0119.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\2d1afe7a11ee4715113679ea08b8ad1946ed90163f7364a71d3d0fd2b075b6a9.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412261~0120.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\2376903674bb5feaa9a5b36370c801386fc1072e56ec4fc446bdfa03263d8267.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412261~0121.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\aa76203c72eb0d005cb5a791c61bd5968c82465e392f56bed8277fa69ea1b2b0.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412261~0122.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\51e20ced131a0168f0820bf603c69c08dea2c825afc1517bf8c729db7eaab59a.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412261~0123.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\7be5c00d5c9fd30c89b8733f24951d2ee591a3bf39ef3fad7bea9f340163802d.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412261~0124.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\33db4177d28adff19ce90a1ecab1c4111671ad843652bd54801af527dd181164.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412261~0125.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\0906c299374154f4780296f0b965ccbeedf9567fbe9d4227c46acc5c042cc8d2.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412261~0126.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\5e7b30a421fb2963f3b3273fd46437f2f0779b284089b8c93eadc5e873f6db21.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412261~0127.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\4ddca7ce89715ed950c4dc4e64c8fc1de0577ac9f9eb0d93855f8d294c30516c.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412261~0128.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\ca53b368876ea624ee468ff85e152f53f455e6b7a2a58b25dfed081a8338d726.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412261~0129.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\6f8f74f48dfa5d4b14791c86e9aaeef641cc29636f3ec3d9be3317ee0ad9c9ab.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412261~0130.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\17fd22836c15e1edae042e503c8bdb8cd2b437c5c7b80b1fa7dd7df9fbebb268.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412261~0131.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\0d2498eae5365790c1b58686c4d37939218ba1e5a63b6dd8e1282a8f3aec255b.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412261~0132.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\a48ee069b3624e088186f83e16314d512488620dba96abf63cb8ce43f4aca4af.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412261~0133.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\533ba0347f6e46c582bef8c83052e95457022c5d345ae759ae1dcffbc9de44a7.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412261~0134.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\a7618891c8ee2c9687c8e2e66350e5f8d2491357f664ff3638a1a233f4dba8ec.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412261~0135.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\82bed1704a41c6812984b6fc3ed321abac14b217d581fc4988f541fdc32c01f8.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412261~0136.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\1aceaccc7972a9692c6653fb16c0a9619cfbdf7cbbd7df26f3cb12180df00384.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412261~0137.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\a68d84681dcf74185fff76d1eaae78932ce50d693394f469db360a35450572b8.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412261~0138.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\a16127587262dc42a8ffdd8dcd0a91a21e71d027556929199b0f28f15695624b.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412261~0139.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\af837042d9773d2d69bfa3f4138cbca8eb6c820f308b579c110cde1b81e17ecc.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412261~0140.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\2f1bd285f1718ad3d45abcc18466b7c0e5c32de13792ae599572bd62762ccb7d.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412261~0141.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\8ae3e8c651f0dd3051f105814bf3330c0c19ef8469b20fb51cab4d06a5726022.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412261~0142.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\27c342e114c0e3f6992311c8b28b01db4a83b38f5ea3d327285cc0188bb058bf.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412261~0143.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\def08681c36f7055729684a99084af2e48ac9fb695f5669103ec2703733eb9be.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412294~0144.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\07d6ebb22f104aff7f60da6e203722eddd306ac5a7708a4aa0072c7b7718ce80.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412294~0145.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\bdc4ed499d6d526d020db7b6814410cb36589b60546db8f692e34cd75ec30b62.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412294~0146.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\f22a86ac49539fcc5d4ec51db5c64050d057d3138918208050fe89360845abdc.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412294~0147.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\e187cc274e737160c1f5ef24aff258b08fcd90bbc393a08a4f7121c42f5173eb.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412294~0148.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\45d3103f1d48ac436c4ab7a0463726d73785ca5f6dd84436adf05dc46ff6098d.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412294~0149.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\5268294c4e447e43f22bd4350eb030e3ef27073405f6c64618ae0b6d9a018315.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412294~0150.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\82f5abb7f26692eba7f2747907c145c2f128d927c86774ce193b1fc46447a0f4.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412294~0151.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\3615e1aa67ca99803ec23027deb5e4aa1f4570aede9dfd8231275da3aca2133f.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412294~0152.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\96e3811a0c9721f0b1f44098637552141453a0e3d99767808af970c7ec5cf2cd.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412294~0153.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\736943517113ea4a5bad4dc383682437a3e52fa1394acb4b723c2e847407ae06.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412294~0154.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\8c3e5329645519f20cbf76689ab0df21f2764b7d645e1492fc3a98319d8c2aee.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412294~0155.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\79242c2267a6dafc354043910fb161e7ccaff483a0a9f1d28e5471507fb72926.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412294~0156.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\82bc5de65ea77ec65d619851f3f647679809a819ab20193976bd82115c18bd86.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412294~0157.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\f2902323208b2b2db0a9bcce77d363e6898339783a7b3c5b108dde7a77dcb3a6.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412294~0158.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\36ca60108c4430a45441e5cbf7993d034f06fde50fd51d41fef135ff75cee7cd.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412294~0159.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\7485902b03010a99887b0fc844c35bed370eef4da8a2ffec257927b1b805b0c2.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412294~0160.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\c3329fca2724dd739bffce1bcae433a2f333bf12acc5a06748746fc69481c476.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412294~0161.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\2656e7e5f708fb51fccf779ed13f6275ce1fc6cb0c7e07eb4abb959e78c37219.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412294~0162.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\9f3546028892a43547f0d1908656011de9533a0330136aa1d750a4dd040a2fc9.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412294~0163.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\cf602ef5bf1bc1a3741bf6e4b23c1a04195513127c083cc31bb8ba856c59657e.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412294~0164.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\5713e97fcb825bffb86dd8ecfa3712073eeca916bc7c7cdb29c7a79f841d0f40.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412294~0165.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\983fefee849c8aef31b7262ee520e8c728ecd7efaade31d47020d5c941b31971.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412294~0166.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\22f0d00419c7a3fe4b307c296271bd7f2715b5b75e2b923d382936ed5865df66.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412294~0167.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\5d09b64459630888b48f0d48d1ab84d51345abb38b65f88c9339e3cdc858ac7c.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412294~0168.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\c26b187e521b7d42a60c7d5a7e10290599241463816a2da96acd71fa15ae3021.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412294~0169.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\147cc8907d8e25e016abaf6ab479f82431381ec359880de83e74f652cf2f4905.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412294~0170.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\b98030f90f805c8de05073da1ad5022907a978afbfedddb1a5f40c3a68a121f1.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412294~0171.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\7cd5e46b8579f084e7338dced716f08d0d54a63dc2721273caff6335326cd401.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412294~0172.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\26cbdd36f3646b60843af16a321dda13e38cbdda060b2beb7904fd69a9a19b45.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412294~0173.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\533321341a0f5d282421a643422bdd65f3da9be659ff1875efa6d43ff646b164.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412294~0174.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\85109214db178268076da1a562ad7e7a6311fc42cd6de52b6812d4e157013b6b.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412294~0175.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\69c9e7ec13282ddbbc352b868d9a0df5cf248d4d837f233fb7de39b97f28790c.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412294~0176.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\83b8b5ccf10bf02901354aaaff7c4ad3ec73ec7bbea37ba8f86f42b726056d71.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412294~0177.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\eb6492ce8300640764abc4f253c36a71e2e56eeee21585e92046714f9b64781e.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412294~0178.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\512a78afb74e40c5866e1555e55f68e99d786952d898c9e908541fe0cbbf987c.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412294~0179.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\aedfb11ee19ff8173243edd45a9f802efeb9ec7b026e80afcfd9e1df8c3d6f15.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412294~0180.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\10dc26381217e2c86898b1d9d926288356866ff583d7c6e6b7f588ade5945eb9.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412294~0181.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\9ae562139fb17bc39dc50f773605d9f937980d53248f25f64111ff04943a47a7.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412294~0182.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\fb675ac88500dfafd1e9cf69a24df090e94a118bef697665ecf6515979429532.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "2873531024-0005-event (1819265446=412294~0183.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\bd3847f27f455f699c53a9ed3ccd7763b4dedac8753243b4b7e71e6d53cb2307.log"
+      },
+      {
+        "stage": "TXTP_RENDERING",
+        "item": "SB_InteractiveMusic447650642-0663-musics~0184.txtp",
+        "status": "failed",
+        "error": "工具失败 exit=1, reason=NormalExit；日志 C:\\Users\\esheep_coder\\AppData\\Local\\HAST\\w\\f0d3763e5fb5\\logs\\txtp-meta\\9927b4f8ee247c78e7bc35bc512a47196ff73b442eab14e3f72b7f87f83b860d.log"
+      }
+    ],
+    "skipped_checkpoints": 122,
+    "status": "部分完成",
+    "imports": [
+      {
+        "project_id": 1,
+        "kind": "full"
+      },
+      {
+        "project_id": 2,
+        "kind": "bgm"
+      }
+    ]
+  },
+  "source_safety": {
+    "before_count": 52,
+    "after_count": 52,
+    "scope": "entire data directory metadata plus selected PCK and manifest hashes",
+    "all_unchanged": true,
+    "files": [
+      {
+        "path": "\\\\?\\E:\\HOYOmusic_extractor\\artifacts\\v04-long-input\\Unicode_音楽 & 测试_aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\\nested_bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\\deep_cccccccccccccccccccccccccccccccccccccccccccccccccc\\Game\\NexusAnima_Data\\PersistentAssets\\Audio\\Pck\\Stream_BGM_MenuObject_c86a13617edb28c3.pck",
+        "sha256": "2cfa13ea77fb33d2cbf1df3555849bdae11bf9eb223192a0ed9fd5e6f4bb69ca",
+        "size": 148542,
+        "mtime_ns": 1795569295525020500,
+        "unchanged": true
+      },
+      {
+        "path": "\\\\?\\E:\\HOYOmusic_extractor\\artifacts\\v04-long-input\\Unicode_音楽 & 测试_aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\\nested_bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\\deep_cccccccccccccccccccccccccccccccccccccccccccccccccc\\Game\\NexusAnima_Data\\StreamingAssets\\Audio\\Pck\\Default_e2b69015deb94686.pck",
+        "sha256": "b23e2ea3821a407dcf18fd53638dcf086bf75920ebe57d8c4d59b97db57a5aa2",
+        "size": 240782,
+        "mtime_ns": 1795539572170947000,
+        "unchanged": true
+      },
+      {
+        "path": "\\\\?\\E:\\HOYOmusic_extractor\\artifacts\\v04-long-input\\Unicode_音楽 & 测试_aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\\nested_bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\\deep_cccccccccccccccccccccccccccccccccccccccccccccccccc\\Game\\NexusAnima_Data\\StreamingAssets\\Audio\\Pck\\Default_Stream_7a11420a0eb82f13.pck",
+        "sha256": "6928e7a0941923b9036abc65315d1a52e66c43c18415796f7ca526e31a0499be",
+        "size": 1630948,
+        "mtime_ns": 1795539572437608300,
+        "unchanged": true
+      }
+    ],
+    "manifests": [
+      {
+        "path": "\\\\?\\E:\\HOYOmusic_extractor\\artifacts\\v04-long-input\\Unicode_音楽 & 测试_aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\\nested_bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\\deep_cccccccccccccccccccccccccccccccccccccccccccccccccc\\Game\\NexusAnima_Data\\PersistentAssets\\Audio\\DownloadMeta\\AudioDownloadManifest.bin",
+        "sha256": "b46b87272e02b287e76940f1fb5cffdbbde09ef93d4c4ca3009384022f16c63a",
+        "unchanged": true
+      },
+      {
+        "path": "\\\\?\\E:\\HOYOmusic_extractor\\artifacts\\v04-long-input\\Unicode_音楽 & 测试_aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\\nested_bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\\deep_cccccccccccccccccccccccccccccccccccccccccccccccccc\\Game\\NexusAnima_Data\\PersistentAssets\\Audio\\Pck\\AudioManifest.json",
+        "sha256": "1095ffbaef32420991034fa4b91d3f7843ed071c100c470606db21c1646ff1af",
+        "unchanged": true
+      },
+      {
+        "path": "\\\\?\\E:\\HOYOmusic_extractor\\artifacts\\v04-long-input\\Unicode_音楽 & 测试_aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\\nested_bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\\deep_cccccccccccccccccccccccccccccccccccccccccccccccccc\\Game\\NexusAnima_Data\\StreamingAssets\\Audio\\Pck\\AudioManifest.json",
+        "sha256": "1095ffbaef32420991034fa4b91d3f7843ed071c100c470606db21c1646ff1af",
+        "unchanged": true
+      }
+    ]
+  },
+  "audio_hashes": {
+    "bgm\\BGM_7e3d689bb6613622028f2eea60044d9eb0e1e05d688065b565b222547bc430d4.wav": "9586f9e784b84af44bc554d9e2fd48f05414ef54ab9cce66e20c876c6f4dc963",
+    "wav\\1017985296__9a26f24d3580b225bd17bc3a5e510a85e371fbd3ef78439220214378a9e6cbd2.wav": "32ee2cb776f3ed0e6f77bbac2d132d4c2c586fd4a5e5cd6575ea07b63ba39390",
+    "wav\\103170343__5944c506aadfa4671f2687dd96beaeca56bd341f8cebcc848c7f1959ddd55720.wav": "854e5877654f6dab50fcb257787a64afd3ce6ce104a07d054664aa7d3e476566",
+    "wav\\1044419920__d047332c139cfbf287f42462bc5175a8eb1228951008f07ee31852fe0a34ea56.wav": "b9118033da4c6d3158296ef0e89593bf5471fe4b2b85a14e46bf35bf3f5cfa9d",
+    "wav\\155923489__779090ea3caf03761b6745e574eba126c352d4dfbbf2cee23f788874af39472e.wav": "f8e4346c2bae03dacdddf6fa66a6037b6706fe2e1bbc052d9e1bfa263ad8eb55",
+    "wav\\316878543__43cabff721025e9da8676b897351016c2f6e8d51f9d29deda096723e57b9789f.wav": "3358807a3277510a86ffdaffb47ff2bac9d6f944e09c55a47ad351bf6974b645",
+    "wav\\334114146__30eae638eb64c17e0184ce4ab461416ff09da5719fecfbbaebd66c4a64787787.wav": "a7dac81be723f14b21637a55cdf18a42957eb13b49c12fa16d14b17223a59949",
+    "wav\\364645995__feb8c89767d3c4ad69c04b8970179b40f73f24d2d4cc4fcfe7b0cceadeba8f9f.wav": "5200899ae7c69740261c4645d4b84dbb025d9b68e1fbb710a07f7dd9c6fca83c",
+    "wav\\399559093__7e57d532db0108f08e4652e007aaf0ec3289a2fa5901f6fab2697780ec2115b8.wav": "f267f91502de8238f5c1d15af654b6d106409773e9e64dc7368f5abbbb096a7a",
+    "wav\\406551854__f7b057e7e759c928b1cd7d84e2087b1d959847714b1ddef6e75b07f650745954.wav": "51f34b3669159baaf899db1fb7fb92594e4d2ac609ac3e0b44262d4b32bd080f",
+    "wav\\435448021__16b01852879cdeea521caa3c8c8f17323912a3ac423eefaa4cc85a49dbf3ee62.wav": "69287a1cc080ee04bf9f2b639a431bcc788e7503bf7b3628bd72180b3002cc53",
+    "wav\\439797279__0434d09db15e3fc279bc97ee8c24bf29a2330191c4bb1fa7f0aa577bead78d61.wav": "a6fe9746158206f5c4ccb9a05d41b8b8a80375b4c0ebdc84a274bec81d83415d",
+    "wav\\443109688__223983e6681ddc159d0e7bbbc160e0cdd40f5be8fa1071655a11d9bddf12993c.wav": "3de8997e5bb6372312eb9065633ced402a40e7a57dfc8c5dfa0f24ac90d5b84f",
+    "wav\\44461619__3146bd78ba81e69ac549c40e9c81cde9d89f04aa729b86a0510adb4b955cd5f3.wav": "757b8acc30e8af17f7002d00fccb5c8ec33000d474f30df999da372a06d15673",
+    "wav\\459082460__9e391e7d13b2020be91c48a89a793727ee1f76ef02ddca48ee5692540475167f.wav": "c53447d164064d552cf82be203a4c3215a166c4fd0d1fc32652369ac274a6b1e",
+    "wav\\548007006__19034cc7f57d6f3af902d8661b8312e0bbe2259a1245847d4dd314603a603a32.wav": "8b8f3060269358bface85e325bd07199926f520fb378bc23901c9bda10f17792",
+    "wav\\614443287__26f796e698781ef9d2987a368373650f37897c41daf6f5812e9ca4367e02ef6c.wav": "a422c2c7f78622a4373af92a15fdb52cab13a8bdf2d4706628138668a8a58e52",
+    "wav\\636836137__bb0f30ff8c8c564688ed999af676fa94ecb247c3f8220eb3d4fb3af7e226f87e.wav": "a1dac40cef9be910ebb7583806010f3d5cbd92a5022a122a7f64e0e3c7a8e388",
+    "wav\\859416032__92d0aac93cedbcd8f95fc6ea5124e8751dc983042aff78c3cdf7601a2f061a6e.wav": "e454fd987e52ba00f0b78217fc29a9bea54991bbdadc12a2491e937859a2c0cb"
+  },
+  "tools": {
+    "audscan": {
+      "status": "ready",
+      "path": "E:\\HOYOmusic_extractor\\dist\\v0.4.0\\run.dist\\tools\\bin\\audscan\\audscan.exe",
+      "version": "audscan 0.1.0",
+      "sha256": "fe2ef041a099fed1bae29cd0bd4c9fd5ef5b2a583e1ff0bc7ee914ba86630741",
+      "signature": "5fa68dd3f7657e6e07a09cfab0af153bd97dc30b0212f7d599722731f4ad1975",
+      "files": {
+        "E:\\HOYOmusic_extractor\\dist\\v0.4.0\\run.dist\\tools\\bin\\audscan\\audscan.exe": "fe2ef041a099fed1bae29cd0bd4c9fd5ef5b2a583e1ff0bc7ee914ba86630741"
+      },
+      "license": "see bundled tool licenses"
+    },
+    "vgmstream": {
+      "status": "ready",
+      "path": "E:\\HOYOmusic_extractor\\dist\\v0.4.0\\run.dist\\tools\\bin\\vgmstream\\vgmstream-cli.exe",
+      "version": "vgmstream CLI decoder r2168 (Oct 25 2026)",
+      "sha256": "10fb0691538d3133f0115a071f89775fc99f32210b7e5991cfc3c2869247e4b2",
+      "signature": "63a6b07c7a1c2976eac7b3eb5e229475b967fcf4e46571046d28d4488dfc7093",
+      "files": {
+        "E:\\HOYOmusic_extractor\\dist\\v0.4.0\\run.dist\\tools\\bin\\vgmstream\\vgmstream-cli.exe": "10fb0691538d3133f0115a071f89775fc99f32210b7e5991cfc3c2869247e4b2",
+        "E:\\HOYOmusic_extractor\\dist\\v0.4.0\\run.dist\\tools\\bin\\vgmstream\\avcodec-vgmstream-63.dll": "047342e36b7f50c9d64e72a9b4b1b18df86e2fc32d6095a189ca361699df166f",
+        "E:\\HOYOmusic_extractor\\dist\\v0.4.0\\run.dist\\tools\\bin\\vgmstream\\avformat-vgmstream-63.dll": "6011518f5614582f14fc412fbf2d5192317b0586bcb8adfe1995320cb7227a0b",
+        "E:\\HOYOmusic_extractor\\dist\\v0.4.0\\run.dist\\tools\\bin\\vgmstream\\avutil-vgmstream-61.dll": "216ccd7ed4dbe224219420eff7d05f62adf1e94105eeaf3b2b6df8a63085caa0",
+        "E:\\HOYOmusic_extractor\\dist\\v0.4.0\\run.dist\\tools\\bin\\vgmstream\\libcelt-0061.dll": "542254723d9100f91cbf18e41c4aff80287c22a9859e9e545c413d984df440ad",
+        "E:\\HOYOmusic_extractor\\dist\\v0.4.0\\run.dist\\tools\\bin\\vgmstream\\libcelt-0110.dll": "bfcc51d865bb3b6a2793381bf535f23ec423feb722b46333fa8556ccdcafa61a",
+        "E:\\HOYOmusic_extractor\\dist\\v0.4.0\\run.dist\\tools\\bin\\vgmstream\\libmpg123-0.dll": "018e6833088b3fc7d9a97c3f45abb5f9f947f7c46de4f17fddf423f430fa70fa",
+        "E:\\HOYOmusic_extractor\\dist\\v0.4.0\\run.dist\\tools\\bin\\vgmstream\\libspeex-1.dll": "04dbc85fcec6c54671535bf39937a70f2dd040a81ad670a0b84de6ca17b39bff",
+        "E:\\HOYOmusic_extractor\\dist\\v0.4.0\\run.dist\\tools\\bin\\vgmstream\\libvorbis.dll": "5f330a20b19b3c70dc43eedcc95891e65940fca04a77155c573efcdd4c2ca665",
+        "E:\\HOYOmusic_extractor\\dist\\v0.4.0\\run.dist\\tools\\bin\\vgmstream\\swresample-vgmstream-7.dll": "6de31a1b0caf676a6ebffceb9f540232db312773e97108cd93967e8a280da96e"
+      },
+      "license": "see bundled tool licenses"
+    },
+    "wwiser": {
+      "status": "ready",
+      "path": "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser.py",
+      "version": "wwiser v20260808 - Wwise .bnk parser by bnnm",
+      "sha256": "6a12fb9ba8ae3dc0724bfdcbf1ab1657e39e9c60e6bea091275cf044e3267323",
+      "signature": "1237d149e5c8801709b5447a1661dc8cecc05dc10d28378f192375aac97b0bd6",
+      "files": {
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser.py": "6a12fb9ba8ae3dc0724bfdcbf1ab1657e39e9c60e6bea091275cf044e3267323",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\__init__.py": "9f70f30f47836cb65698c94675a43ebe7d78b00fdf00a43a6df76db67d08589a",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\generator\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\generator\\registry\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\generator\\registry\\wgamesync.py": "93bca97e6071bd334083f9af4adcfab726b1d6c69d2092459145205634f9eaf2",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\generator\\registry\\wgamevars.py": "d84fcd0a9e6fff87b943d0335152b85cb9d175f1ba81f46ef1a505c477669e34",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\generator\\registry\\wparams.py": "bfd192cd03a86cec97132b436ae7ec655dcce309505deefc66b06a089275a8d8",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\generator\\registry\\wstatechunks.py": "52c7b76d1d17e81414d35cf9d07380245126f138ab021532afa8c66bcd794fc9",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\generator\\registry\\wstingers.py": "376f130d2467b760e3fb3372a587c1de63dadd4a68e35eb0a9e747561f9bf1a3",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\generator\\registry\\wtransitions.py": "de42b8484d65b0ccf2cf33d27ba46f09c28c64a0424e54d453893698ac17ff11",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\generator\\render\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\generator\\render\\bnode_automation.py": "709e96b454eb18e72affea0d46a22d414f40120dd37dacaf2035a64e9ae8ba2f",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\generator\\render\\bnode_auxs.py": "ca66b2b16d236b1c6f694c978b92a2a5145b9ad26363e3bf6d0f3dd198a6a199",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\generator\\render\\bnode_base.py": "b7ab9752fac29f17900bc5f7dce116c74144b81bee87ef8631f4995773b7f2bc",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\generator\\render\\bnode_fxs.py": "2c33216e7751fa8afd7bbc942db4abacf07f67e9cb562eaef2accada721461e4",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\generator\\render\\bnode_hircs.py": "ffe5196e9504c74d4402737ed906d6fc0bc2e03e507d74843aa907a7ad3e1175",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\generator\\render\\bnode_markers.py": "fc784e7667f8e23a169541c18a67635b7f5150a955e1ebcaf9419786a77a8046",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\generator\\render\\bnode_props.py": "e9bfe9a8f3e2ea223ea8f7dba29c8921fbd7d220e62acaab61ba59bc5d751305",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\generator\\render\\bnode_rtpc.py": "c945508045a59838881ead4326dabadcc191ed935d965ee61a132363ab0ac484",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\generator\\render\\bnode_rules.py": "148c29b7a008a5c3ba93aeb0c5253ad9bf1b288434140540262f59692161063d",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\generator\\render\\bnode_source.py": "d4527e48d14b62576fd5e79c30cc597e136a42fa1dd6c016b11c5c8d6ce848b4",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\generator\\render\\bnode_statechunk.py": "213dd5c255e6fc48f282064555a9a8b43bb4e1453f19942cb3d5778a3fa31faa",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\generator\\render\\bnode_stinger.py": "ea00b8d1b3f20bbc3d90acad0101def405c6b9c4eb1cea535df41b447b0fca9c",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\generator\\render\\bnode_tree.py": "794b04416f98c3dfe1a924f3ed4a75f261b0974512407f274150afe011a140b9",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\generator\\render\\rnode_base.py": "fd6da7f1ab0fd9e6ad270ec9e24304d8d444e95b2fa5da89822a56fc3186f70f",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\generator\\render\\rnode_hircs.py": "f63b49557e42428ddc473af0bc88e4bc7af13d707f57215724e0959d4240ce54",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\generator\\render\\wbuilder.py": "ec69c3ee19ea0b2663844812b14574d2c7f77d7596d76a428d3d7545e63c014a",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\generator\\render\\wbuilder_util.py": "7cbd342596c93dbb290eed45e961afb8cbac1e8064263bdc9816161b972f1f9e",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\generator\\render\\wglobalsettings.py": "dc0f7721a9fecb57ce56ab54130b7404046b85e25645742efe01319dcbffe83d",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\generator\\render\\wmediaindex.py": "35dfea8ee7ee204430ffb3af4317aa5fc6bda16d839cc2d39168a890fe171536",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\generator\\render\\wproperties.py": "9b531f43e43252d96b3c55cf9fa7fe9adb0991b8d044542f2f30bceda30c7727",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\generator\\render\\wrenderer.py": "ee1c0d79dcab1d009be94285af247a3ffd1b28ae3f2a4bfe3e175940cedc93f5",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\generator\\render\\wrenderer_util.py": "e308f98661be58eb8156ec9588cbc1bf1a0e45bfb121a0362f48aafcfaeeccf5",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\generator\\render\\wstate.py": "a550268630d012704ce6650f081e7cc23133328a0e8c43b4b576afe350febd16",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\generator\\txtp\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\generator\\txtp\\hnode_envelope.py": "bc90792b0856aff561e7d6c612f9a013e0619d79a9eb9c6ad99658deefa0acb6",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\generator\\txtp\\hnode_misc.py": "7c603c29075c8c1a9a934abbee0abd76cff56a91e5b41d6197ced10b1ec2cb03",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\generator\\txtp\\wtxtp.py": "f418e5f1d3b6a14b2bb5aded98fb6240d2549c6fdda786b55d9149a17fe9e7a7",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\generator\\txtp\\wtxtp_debug.py": "604572ca61c7792011b16e995deb3af4fe70f2b19d3b27a006104250985d7da9",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\generator\\txtp\\wtxtp_fields.py": "21dd7074cfd61bc0de6b71f9aa2e6b11caf2f67607e2085d9f02fad646896dfc",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\generator\\txtp\\wtxtp_info.py": "8d91c54199bdc58318e048a86eebbda87c7554da048d1e30440dfc5fba8140cc",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\generator\\txtp\\wtxtp_namer.py": "27ccd52e00a4f55d9167876dd1cbee274f748ccbf533e3e7bfdfda55072bb826",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\generator\\txtp\\wtxtp_printer.py": "0f168e9d578e2dffcc5ddb891031676ec906db29bb59374e06779d1e5680beb6",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\generator\\txtp\\wtxtp_renamer.py": "a81f8a379ae31a08801da3929034dfe826b93c8fbf784d7a027f9061b2bb51ee",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\generator\\txtp\\wtxtp_simplifier.py": "a3b435ae64b0169c66b6e1c4173e7c91e13090050d727ceb40fc72d061831431",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\generator\\txtp\\wtxtp_tree.py": "766a5e4ec282307ba78bee7bd7324853bf183d4011f612e154e3d7bdf07582d7",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\generator\\wexternals.py": "0823a0e8a92bd3fe648e56b6c92c24b94abde865cd1f7e0204550fef497ea92c",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\generator\\wfilter.py": "28e964ddf998525faffd401b6453bb1884268cdaacd5496719309f520238a1cd",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\generator\\wgenerator.py": "ca1e703dcd94642274714a7711239f55e2d28fc1647f31fd9d734d5d27d1899a",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\generator\\wlang.py": "89f0e66c0e4a31bb800c55976cdc5bef323d1cefe5350d99a6bd433db85a9e7d",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\generator\\wlocator.py": "439ead17932952728d0837c51322da57beeb86e6c66996ea7cab0a9e75204e8d",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\generator\\wmover.py": "4bcde8c6e5ad827d2fc92f9647c9e8227e82c15ae19a59266c8f0367039b116f",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\generator\\wreport.py": "eebddff03d9a3fa3b494af79491f0471d4ea0fbc890f2856ef0a84c3a6fb53e6",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\generator\\wstats.py": "d098ee7cc712c806328d4646befb9c4a0265b05d60340d03901d26cc8c9d8062",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\generator\\wtags.py": "ee77244e562c264dc489367f7a97145e4532b597415e2dc56586c222a2c79f0a",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\generator\\wtxtp_cache.py": "b87ef8c6030b298790e05579e349fc9063af3d08b8f632ba01a77d5950c5a1d4",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\names\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\names\\wnamedumper.py": "54c202b3819fc4f6e349312f7814cd2202f201bfaa0c2fa512c3aef74350ecd6",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\names\\wnamerow.py": "276871de4db911450f59ea4c08eaeac1c87bb10ca06edeb1c2fd26586d75ca4d",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\names\\wnames.py": "08c0489aed512ec66a1de4acf6ca176981bcf9f5ced7039ece98b4b9e177b98b",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\names\\wnconfig.py": "f59f0bf871e66586e40acdfbbcb2552bf627bdbd43b3a838e7a668cbe7a32b0e",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\names\\wsqlite.py": "e90df3a7da94816671c27ca726c0fee6c7ba0106ddbe2cb5493ff5a983ae08fa",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\parser\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\parser\\wdefs.py": "554489727fbb785500012e2e1dd000330e548c88b488e43297550698dc88815a",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\parser\\wfinder.py": "3f76237e89fb75713afc260004fb5ffb44346d36285ec5aa782debb10afb9c47",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\parser\\wfmt.py": "f392f234388798b3e3272099412f116a17c964ef84b142c79b388fa72900caa5",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\parser\\wio.py": "f71750a2c6648b005a6cd0c4e3b525c0b38e21cef537e6e4a707777fae1a9308",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\parser\\wmodel.py": "ef17deac475d1596854b7d7bc561bd6049414983dbba7857ae33619bda535ccc",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\parser\\wparser.py": "ff31f218a2763a551bce78a5bcc082387c2205f358732c9fbb19afd93d47486d",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\parser\\wparser_cls.py": "4d8bd39308a6c157a8dc6bc230864eeb81679e4f2ce31afb9343960fbe9159fd",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\parser\\wparser_plg.py": "8943743bcd961188c810a98afffc855053a9fa56472b81174b5eb5960da799ac",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\tools\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\tools\\wcleaner.py": "86c5cf4b5a04375909863182c75d1e17cb387475b352ed8b817561279f1467ac",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\tools\\wcleaner_unused.py": "da6f47058023b07c7410384e4d3396507eb6050f47d20b6f5521af994642d454",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\tools\\wcleaner_unwanted.py": "182d9b84a4bf2a7be964c035f9aa1baab22ff3a3dd603a299c56c8173182c369",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\tools\\wconfigini.py": "cb2f4750d37228e7f910b60e246295baa2f0b0b093b0064d8e393fbecd612328",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\viewer\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\viewer\\wdumper.py": "d9de4ccb438991771d4637e3133bfc4f1d269138aff8fc502d08689dd0d2aa97",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\viewer\\wloader.py": "a635dbc6ba8fdf0ca40c2cb103a59e2723054a81b893b2cdad9e835f9551720e",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\viewer\\wmarkdown.py": "2149aeeb043d0514d687591d8c0e5644f95db24b8afcce893504cbc1c2b2bd30",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\viewer\\wtemplate.py": "40eaf1d168869b9e62beabf1afc871f194d6911f655ad41b1808802711636fac",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\viewer\\wview.py": "1b33d0d06435e1c272d93ebc4809d35319955711279830528f5316f2262e60cc",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\wcli.py": "5baa8019b0460a61cf3714b59202202eab34ada1bae6ec0a2b330887a5578e82",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\wfnv.py": "43f63b32620913dc429ebe1dee20d0b09b25e556fd6d36b54b5847b5250542be",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\wgui.py": "39070bac90cc3b1640b9eda31cf81b2dc4e7a05e5e3c35dd1235f473cfbfebc8",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\wlogs.py": "9977831316d05d5aabe6b82d195714bd051d1e34379c46972e9401839a78f339",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\wtests.py": "56b6f1574f7cf4b21e6dbaafa5ffc5683e0a9cd40ffdaa1a1258385a19a4e303",
+        "E:\\NexusAnima_AnimeStudio_Debug\\wwise_extract\\tools\\wwiser\\wwiser\\wversion.py": "b6ff67e84109477162b43790f42dcc65e1250f87d063a2d8c0f177e657b7447d",
+        "E:\\HOYOmusic_extractor\\dist\\v0.4.0\\run.dist\\tools\\runtime\\python3.dll": "f01ce0f091b3f7660cc9a00a96d508ec3076ccd13a045d09d09443effe57f5cf",
+        "E:\\HOYOmusic_extractor\\dist\\v0.4.0\\run.dist\\tools\\runtime\\python312.dll": "7e5b70f491585c51a309e7de9d03f0258dbacabb853e7db44f85dda24e54d7e2",
+        "E:\\HOYOmusic_extractor\\dist\\v0.4.0\\run.dist\\tools\\runtime\\vcruntime140.dll": "f18b2e10bce61f9d9b721561c165c4d2486b30fc486d62d5a6e45ed76049c252",
+        "E:\\HOYOmusic_extractor\\dist\\v0.4.0\\run.dist\\tools\\runtime\\vcruntime140_1.dll": "fe4f518343d41037b301396397b19be2ecf6afecc2ab4b965fbf6579c092b8dd",
+        "E:\\HOYOmusic_extractor\\dist\\v0.4.0\\run.dist\\tools\\runtime\\python.exe": "8b3dd06c02d038c4cc10a0dd132285a7b07bed5e4e6c20251c896105c69e266a"
+      },
+      "license": "external configuration required; no redistribution license supplied"
+    }
+  },
+  "seconds": 32.8363995552063
+}

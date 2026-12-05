@@ -1,3 +1,19 @@
+# Hoyo Audio Studio V0.4.0
+
+启动：《启动 V0.4.cmd》或 `dist/v0.4.0/run.dist/HoyoAudioStudio.exe`，保留整个目录。实际长路径验收样本可用《查看 V0.4 长路径验收样本.cmd》打开独立测试库。
+
+新增跨进程 OS 提取锁、全局任务状态、独立短工作区、任务拥有的 Junction 输入别名、Python 长路径提交和文件冲突保护。工具仍需首次显式配置已有 wwiser，由内置隔离 Python 执行。
+
+原有 44 项回归保留，共 63 项通过。独立版完成不同安装目录争锁、真实 297 字符输入/270 字符输出、取消恢复、进程终止恢复与工具实际运行验证。
+
+[V0.4 开发报告](docs/v0.4_development_report.md)、[预检报告](docs/v0.4_preflight_test_report.md)、[最新全量计划](reports/v0.4_full_extraction_plan.md)、[全量报告](docs/v0.4_full_extraction_report.md)、[已知限制](docs/v0.4_known_issues.md)。全量实时/最终状态以 [full_extraction_summary.json](reports/full_extraction_summary.json) 为准；完整原始任务日志保留在计划中的 work_root。
+
+本轮全量范围为重新验证的 15 个已安装 PCK；15 个未安装外语包保留 MISSING。使用全新输出任务和隔离用户库，原有 163 首 BGM 及人工名称不被覆盖，命名只生成预览。
+
+已完成 15 个已安装 PCK 全量提取，12,696 个 WAV 与历史参考 SHA256 全部一致。164 个 BGM 播放候选对应 163 份唯一 PCM，命名只生成待审预览。
+
+以下保留历史版本说明：
+
 # Hoyo Audio Studio V0.3.0
 
 启动：`dist/v0.3.0/run.dist/HoyoAudioStudio.exe`，请保留整个目录。也可双击根目录“启动 V0.3.cmd”。

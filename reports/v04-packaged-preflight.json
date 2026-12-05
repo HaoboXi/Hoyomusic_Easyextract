@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "normal": {
+    "status": "passed",
+    "max_external_path_length": 149,
+    "input_length": 297,
+    "output_length": 270,
+    "cancel_status": "已取消",
+    "skipped_checkpoints": 122
+  },
+  "terminated_and_resumed": {
+    "status": "passed",
+    "job_id": "f0d3763e5fb54172af7c3c433bfae128",
+    "recovered_status": "等待恢复",
+    "skipped_checkpoints": 122,
+    "decoded": 18,
+    "junction_cleanup_verified": true
+  }
+}
